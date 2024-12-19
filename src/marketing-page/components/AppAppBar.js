@@ -6,7 +6,6 @@ import Toolbar from "@mui/material/Toolbar";
 import Button from "@mui/material/Button";
 import IconButton from "@mui/material/IconButton";
 import Container from "@mui/material/Container";
-import Divider from "@mui/material/Divider";
 import MenuItem from "@mui/material/MenuItem";
 import Drawer from "@mui/material/Drawer";
 import MenuIcon from "@mui/icons-material/Menu";
@@ -129,7 +128,7 @@ export default function AppAppBar() {
                 variant="text"
                 color="info"
                 size="small"
-                href="/entrevistas"
+                href="/entrevistas.html"
               >
                 Entrevistas
               </Button>
