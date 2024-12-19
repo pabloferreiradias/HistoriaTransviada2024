@@ -145,10 +145,10 @@ export default function Footer() {
               <Typography variant="body2" sx={{ fontWeight: "medium" }}>
                 Dados
               </Typography>
-              <Link color="text.secondary" variant="body2" href="/dashboad">
+              <Link color="text.secondary" variant="body2" href="/dashboad.html">
                 Dashboard de Teses
               </Link>
-              <Link color="text.secondary" variant="body2" href="/entrevistas">
+              <Link color="text.secondary" variant="body2" href="/entrevistas.html">
                 Entrevistas
               </Link>
             </Box>
@@ -162,13 +162,13 @@ export default function Footer() {
               <Typography variant="body2" sx={{ fontWeight: "medium" }}>
                 Dados Externos
               </Typography>
-              <Link color="text.secondary" variant="body2" href="/voyant">
+              <Link color="text.secondary" variant="body2" href="/voyant.html">
                 Voyant Tools
               </Link>
-              <Link color="text.secondary" variant="body2" href="/orientadores">
+              <Link color="text.secondary" variant="body2" href="/orientadores.html">
                 Rede de Orientadores e Bancas
               </Link>
-              <Link color="text.secondary" variant="body2" href="/citados">
+              <Link color="text.secondary" variant="body2" href="/citados.html">
                 Rede de Autorias Citadas
               </Link>
             </Box>
@@ -182,10 +182,10 @@ export default function Footer() {
               <Typography variant="body2" sx={{ fontWeight: "medium" }}>
                 Sobre
               </Typography>
-              <Link color="text.secondary" variant="body2" href="/projeto">
+              <Link color="text.secondary" variant="body2" href="/projeto.html">
                 Projeto
               </Link>
-              <Link color="text.secondary" variant="body2" href="/autoria">
+              <Link color="text.secondary" variant="body2" href="/autoria.html">
                 Autoria
               </Link>
             </Box>

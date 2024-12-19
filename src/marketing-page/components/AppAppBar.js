@@ -83,7 +83,7 @@ export default function AppAppBar() {
             </Button>
 
             <Box sx={{ display: { xs: "none", md: "flex" } }}>
-              <Button variant="text" color="info" size="small" href="/dashboad">
+              <Button variant="text" color="info" size="small" href="/dashboad.html">
                 Dashboad De Pesquisas
               </Button>
 
@@ -109,17 +109,17 @@ export default function AppAppBar() {
                 }}
               >
                 <MenuItem onClick={handleClose}>
-                  <Link underline="none" href="/voyant">
+                  <Link underline="none" href="/voyant.html">
                     Voyant Tools
                   </Link>
                 </MenuItem>
                 <MenuItem onClick={handleClose}>
-                  <Link underline="none" href="/orientadores">
+                  <Link underline="none" href="/orientadores.html">
                     Rede de Orientadores e Bancas
                   </Link>
                 </MenuItem>
                 <MenuItem onClick={handleClose}>
-                  <Link underline="none" href="/citados">
+                  <Link underline="none" href="/citados.html">
                     Rede de Autorias Citadas
                   </Link>
                 </MenuItem>
@@ -155,12 +155,12 @@ export default function AppAppBar() {
                 }}
               >
                 <MenuItem onClick={handleClose3}>
-                  <Link underline="none" href="/projeto">
+                  <Link underline="none" href="/projeto.html">
                     O Projeto
                   </Link>
                 </MenuItem>
                 <MenuItem onClick={handleClose3}>
-                  <Link underline="none" href="/autoria">
+                  <Link underline="none" href="/autoria.html">
                     A Autoria
                   </Link>
                 </MenuItem>
@@ -239,37 +239,37 @@ export default function AppAppBar() {
                   </Link>
                 </MenuItem>
                 <MenuItem>
-                  <Link underline="none" href="/dashboad">
+                  <Link underline="none" href="/dashboad.html">
                     Dashboad De Pesquisas
                   </Link>
                 </MenuItem>
                 <MenuItem>
-                  <Link underline="none" href="/voyant">
+                  <Link underline="none" href="/voyant.html">
                     Dados Externos - Voyant Tools
                   </Link>
                 </MenuItem>
                 <MenuItem>
-                  <Link underline="none" href="/orientadores">
+                  <Link underline="none" href="/orientadores.html">
                     Dados Externos - Rede de Orientadores e Bancas
                   </Link>
                 </MenuItem>
                 <MenuItem>
-                  <Link underline="none" href="/citados">
+                  <Link underline="none" href="/citados.html">
                     Dados Externos - Rede de Autorias Citadas
                   </Link>
                 </MenuItem>
                 <MenuItem>
-                  <Link underline="none" href="/entrevistas">
+                  <Link underline="none" href="/entrevistas.html">
                     Entrevistas
                   </Link>
                 </MenuItem>
                 <MenuItem>
-                  <Link underline="none" href="/projeto">
+                  <Link underline="none" href="/projeto.html">
                     Sobre - O Projeto
                   </Link>
                 </MenuItem>
                 <MenuItem>
-                  <Link underline="none" href="/autoria">
+                  <Link underline="none" href="/autoria.html">
                     Sobre - A Autoria
                   </Link>
                 </MenuItem>
