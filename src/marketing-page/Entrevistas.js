@@ -1,11 +1,12 @@
 import * as React from "react";
-import Link from "@mui/material/Link";
 import Box from "@mui/material/Box";
 import Container from "@mui/material/Container";
 import Stack from "@mui/material/Stack";
-import Typography from "@mui/material/Typography";
+import { useTheme } from "@mui/material/styles";
 
 export default function Entrevistas(props) {
+  const theme = useTheme();
+
   const videoData = [
     {
       id: "8ouAnlVitio",
@@ -94,7 +95,7 @@ export default function Entrevistas(props) {
           <div>
             <h1
               style={{
-                color: "#FFF",
+                color: theme.palette.mode === "light" ? "#000" : "#FFF",
                 textAlign: "center",
               }}
             >
