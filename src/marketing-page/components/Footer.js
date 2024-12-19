@@ -207,6 +207,7 @@ export default function Footer() {
               allowfullscreen=""
               allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
               loading="lazy"
+              style={{ borderRadius: "16px" }}
             ></iframe>
           </Box>
         </Box>
