@@ -30,7 +30,7 @@ export default function MyApp(props) {
     <AppCacheProvider {...props}>
       <Head>
       <title>História Transviada</title>
-        <meta name="viewport" content="initial-scale=1, width=device-width" />
+        <meta name="viewport" content="initial-scale=0.5, width=device-width" />
       </Head>
       <AppTheme theme={theme} themeComponents={xThemeComponents}>
         {/* CssBaseline kickstart an elegant, consistent, and simple baseline to build upon. */}

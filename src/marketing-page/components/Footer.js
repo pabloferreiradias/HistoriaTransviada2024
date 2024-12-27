@@ -8,7 +8,7 @@ import Typography from "@mui/material/Typography";
 import InstagramIcon from "@mui/icons-material/Instagram";
 import YouTubeIcon from "@mui/icons-material/YouTube";
 import { useTheme } from "@mui/material/styles";
-import { red, blue } from '@mui/material/colors';
+import { red, blue } from "@mui/material/colors";
 
 function Copyright() {
   return (
@@ -33,21 +33,23 @@ export default function Footer() {
   return (
     <div>
       <Container
+        id="footer_main_container"
         sx={{
           display: "flex",
           flexDirection: { sm: "column", md: "row" },
           gap: { xs: 4, sm: 8 },
           pt: { xs: 8, sm: 10 },
-          textAlign: { sm: "left", md: "left" },
           alignItems: "flex-start",
+          justifyContent: "center",
         }}
       >
         <Box
+          id="footer_first_box"
           sx={{
             display: "flex",
             flexDirection: { xs: "row", sm: "column" },
             width: "40%",
-            justifyContent: "space-between",
+            justifyContent: "center",
           }}
         >
           <Stack
@@ -146,10 +148,18 @@ export default function Footer() {
               <Typography variant="body2" sx={{ fontWeight: "medium" }}>
                 Dados
               </Typography>
-              <Link color="text.secondary" variant="body2" href="/dashboad.html">
+              <Link
+                color="text.secondary"
+                variant="body2"
+                href="/dashboad.html"
+              >
                 Dashboard de Pesquisas
               </Link>
-              <Link color="text.secondary" variant="body2" href="/entrevistas.html">
+              <Link
+                color="text.secondary"
+                variant="body2"
+                href="/entrevistas.html"
+              >
                 Entrevistas
               </Link>
             </Box>
@@ -166,7 +176,11 @@ export default function Footer() {
               <Link color="text.secondary" variant="body2" href="/voyant.html">
                 Voyant Tools
               </Link>
-              <Link color="text.secondary" variant="body2" href="/orientadores.html">
+              <Link
+                color="text.secondary"
+                variant="body2"
+                href="/orientadores.html"
+              >
                 Rede de Orientadores e Bancas
               </Link>
               <Link color="text.secondary" variant="body2" href="/citados.html">
