@@ -15,6 +15,7 @@ import Menu from "@mui/material/Menu";
 import Link from "@mui/material/Link";
 import InstagramIcon from "@mui/icons-material/Instagram";
 import YouTubeIcon from "@mui/icons-material/YouTube";
+import { red, blue } from '@mui/material/colors';
 
 const StyledToolbar = styled(Toolbar)(({ theme }) => ({
   display: "flex",
@@ -96,7 +97,7 @@ export default function AppAppBar() {
                 aria-expanded={open2 ? "true" : undefined}
                 onClick={handleClick}
               >
-                Dados Externos
+                Redes e Dados Textuais
               </Button>
               <Menu
                 id="dados-externos-menu"
@@ -190,7 +191,7 @@ export default function AppAppBar() {
               aria-label="Instagram"
               sx={{ alignSelf: "center" }}
             >
-              <InstagramIcon />
+              <InstagramIcon sx={{ color: blue[900] }} />
             </IconButton>
             <IconButton
               color="inherit"
@@ -200,7 +201,7 @@ export default function AppAppBar() {
               aria-label="Youtube"
               sx={{ alignSelf: "center" }}
             >
-              <YouTubeIcon />
+              <YouTubeIcon sx={{ color: red[900] }} />
             </IconButton>
 
             <ColorModeIconDropdown />
@@ -244,17 +245,17 @@ export default function AppAppBar() {
                 </MenuItem>
                 <MenuItem>
                   <Link underline="none" href="/voyant.html">
-                    Dados Externos - Voyant Tools
+                    Redes e Dados Textuais - Voyant Tools
                   </Link>
                 </MenuItem>
                 <MenuItem>
                   <Link underline="none" href="/orientadores.html">
-                    Dados Externos - Rede de Orientadores e Bancas
+                    Redes e Dados Textuais - Rede de Orientadores e Bancas
                   </Link>
                 </MenuItem>
                 <MenuItem>
                   <Link underline="none" href="/citados.html">
-                    Dados Externos - Rede de Autorias Citadas
+                    Redes e Dados Textuais - Rede de Autorias Citadas
                   </Link>
                 </MenuItem>
                 <MenuItem>

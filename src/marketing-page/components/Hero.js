@@ -5,8 +5,11 @@ import Container from "@mui/material/Container";
 import Link from "@mui/material/Link";
 import Stack from "@mui/material/Stack";
 import Typography from "@mui/material/Typography";
+import { useTheme } from "@mui/material/styles";
 
 export default function Hero() {
+  const theme = useTheme();
+
   return (
     <Box id="hero">
       <Container
@@ -21,21 +24,25 @@ export default function Hero() {
         <Stack
           spacing={2}
           useFlexGap
-          sx={{ alignItems: "center",width:"100%", }}
+          sx={{ alignItems: "center", width: "100%" }}
         >
           <img
-            src={`img/logo.png`}
+            src={
+              theme.palette.mode === "light"
+                ? `img/logo.png`
+                : `img/capa_youtube_cut.png`
+            }
             alt={"Historia Transviada"}
             loading="lazy"
-            width={"260px"}
+            width={"200px"}
           />
           <Typography
             sx={{
               textAlign: "center",
               color: "text.secondary",
-             width:"100%",
+              width: "100%",
               fontSize: "18px",
-              marginTop: "64px"
+              marginTop: "64px",
             }}
           >
             Está chegando agora? Aqui você encontra uma curadoria de dados de
@@ -50,18 +57,34 @@ export default function Hero() {
             sx={{
               textAlign: "center",
               color: "text.secondary",
-              width:"100%",
+              width: "100%",
               fontSize: "18px",
             }}
           >
             Explore os dados aqui no site e conheça as redes sociais do projeto
-            no YouTube e no Instagram.
+            no{" "}
+            <Link
+              href="https://www.youtube.com/@historiatransviada"
+              target="_blank"
+              rel="noreferrer noopener"
+            >
+              YouTube
+            </Link>{" "}
+            e no{" "}
+            <Link
+              href="https://www.instagram.com/historiatransviada/"
+              target="_blank"
+              rel="noreferrer noopener"
+            >
+              Instagram
+            </Link>
+            .
           </Typography>
           <Typography
             sx={{
               textAlign: "center",
               color: "text.secondary",
-              width:"100%",
+              width: "100%",
               fontSize: "18px",
             }}
           >
@@ -73,18 +96,26 @@ export default function Hero() {
             sx={{
               textAlign: "center",
               color: "text.secondary",
-              width:"100%",
+              width: "100%",
               fontSize: "18px",
             }}
           >
-            Caso queria visualizar a tese, clique aqui.
+            Caso queira visualizar a tese,{" "}
+            <Link
+              href="https://repositorio.fgv.br/items/bf06b4a6-e41c-4b46-99dc-3db567a4d60d"
+              target="_blank"
+              rel="noreferrer noopener"
+            >
+              clique aqui
+            </Link>
+            .
           </Typography>
           <Typography
             sx={{
               textAlign: "center",
               color: "text.secondary",
-              width:"100%",
-              marginTop: "64px"
+              width: "100%",
+              marginTop: "64px",
             }}
           >
             Como citar esse projeto: (formato ABNT): CANABARRO, Ronald.

@@ -6,6 +6,10 @@ import {
   useMaterialReactTable,
 } from "material-react-table";
 import { Teses } from "../internals/data/Teses";
+import Link from "@mui/material/Link";
+import { mkConfig, generateCsv, download } from 'export-to-csv';
+import FileDownloadIcon from '@mui/icons-material/FileDownload';
+import { Box, Button } from '@mui/material';
 
 export default function TesesTable({
   filtredData: filtredData,
@@ -48,7 +52,7 @@ export default function TesesTable({
         header: "Universidade",
         enableHiding: true, //disable a feature for this column
         enableGlobalFilter: false,
-        filterVariant: 'select',
+        filterVariant: "select",
         enableColumnFilter: true,
       },
       {
@@ -64,17 +68,17 @@ export default function TesesTable({
         enableHiding: true, //disable a feature for this column
         enableGlobalFilter: false,
         enableColumnFilter: true,
-        filterVariant: 'select',
+        filterVariant: "select",
       },
       {
         accessorKey: "data_defesa", //simple recommended way to define a column
         header: "Data da defesa",
         enableHiding: true, //disable a feature for this column
         enableGlobalFilter: false,
-        filterVariant: 'select',
+        filterVariant: "select",
         filterSelectOptions: listaAnos,
-        filterFn: 'includesString',
-        Cell: ({ cell }) => renderDataDefesa(cell.getValue())
+        filterFn: "includesString",
+        Cell: ({ cell }) => renderDataDefesa(cell.getValue()),
       },
       {
         accessorKey: "cidade", //simple recommended way to define a column
@@ -116,6 +120,7 @@ export default function TesesTable({
         enableHiding: true, //disable a feature for this column
         enableGlobalFilter: false,
         enableColumnFilter: false,
+        Cell: ({ cell }) => renderLink(cell.getValue()),
       },
     ],
     []
@@ -123,7 +128,17 @@ export default function TesesTable({
 
   const renderDataDefesa = (date) => {
     const dateArray = date.split("-");
-    return dateArray[2] + "/" + dateArray[1] + "/" + dateArray[0]
+    return dateArray[2] + "/" + dateArray[1] + "/" + dateArray[0];
+  };
+
+  const renderLink = (url) => {
+    if (url == "PDF por e-mail") return url;
+
+    return (
+      <Link href={url} target="_blank" rel="noreferrer noopener">
+        Link Aqui
+      </Link>
+    );
   };
 
   const handleFilterChange = (updater) => {
@@ -136,6 +151,17 @@ export default function TesesTable({
     setColumnFilters((prevFilter) =>
       updater instanceof Function ? updater(prevFilter) : updater
     );
+  };
+
+  const csvConfig = mkConfig({
+    fieldSeparator: ',',
+    decimalSeparator: '.',
+    useKeysAsHeaders: true,
+  });
+
+  const handleExportData = () => {
+    const csv = generateCsv(csvConfig)(data);
+    download(csvConfig)(csv);
   };
 
   const table = useMaterialReactTable({
@@ -162,6 +188,35 @@ export default function TesesTable({
         link_de_acesso: false,
       },
     },
+    muiTableBodyRowProps: ({ row }) => ({
+      onClick: (event) => {
+        if (row.original.link_de_acesso == "PDF por e-mail") {
+          alert("Para ter acesso a essa pesquisa, entre em contato por email")
+          return true;
+        }
+        window.open(row.original.link_de_acesso, '_blank').focus();
+      },
+      sx: {
+        cursor: 'pointer', //you might want to change the cursor too when adding an onClick
+      },
+    }),
+    renderTopToolbarCustomActions: ({ table }) => (
+      <Box
+        sx={{
+          display: 'flex',
+          gap: '16px',
+          padding: '8px',
+          flexWrap: 'wrap',
+        }}
+      >
+        <Button
+          //export all data that is currently in the table (ignore pagination, sorting, filtering, etc.)
+          onClick={handleExportData}
+          startIcon={<FileDownloadIcon />}
+        >
+        </Button>
+      </Box>
+    ),
     localization: {
       actions: "Ações",
       and: "e",

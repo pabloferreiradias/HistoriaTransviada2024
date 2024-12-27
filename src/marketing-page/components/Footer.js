@@ -8,6 +8,7 @@ import Typography from "@mui/material/Typography";
 import InstagramIcon from "@mui/icons-material/Instagram";
 import YouTubeIcon from "@mui/icons-material/YouTube";
 import { useTheme } from "@mui/material/styles";
+import { red, blue } from '@mui/material/colors';
 
 function Copyright() {
   return (
@@ -74,7 +75,7 @@ export default function Footer() {
                 alt={"Faperj"}
                 loading="lazy"
                 style={{ objectFit: "contain" }}
-                width={"200px"}
+                width={"150px"}
               />
             </Link>
             <Link href="https://cpdoc.fgv.br/" underline="none" target="_blank">
@@ -84,7 +85,7 @@ export default function Footer() {
                 alt={"FGV"}
                 loading="lazy"
                 style={{ objectFit: "contain" }}
-                width={"200px"}
+                width={"150px"}
               />
             </Link>
           </Stack>
@@ -100,7 +101,7 @@ export default function Footer() {
                 alt={"Capes"}
                 loading="lazy"
                 style={{ objectFit: "contain" }}
-                width={"200px"}
+                width={"150px"}
               />
             </Link>
             <Link
@@ -114,7 +115,7 @@ export default function Footer() {
                 alt={"Saberes Historicos"}
                 loading="lazy"
                 style={{ objectFit: "contain" }}
-                width={"200px"}
+                width={"150px"}
               />
             </Link>
           </Stack>
@@ -146,7 +147,7 @@ export default function Footer() {
                 Dados
               </Typography>
               <Link color="text.secondary" variant="body2" href="/dashboad.html">
-                Dashboard de Teses
+                Dashboard de Pesquisas
               </Link>
               <Link color="text.secondary" variant="body2" href="/entrevistas.html">
                 Entrevistas
@@ -160,7 +161,7 @@ export default function Footer() {
               }}
             >
               <Typography variant="body2" sx={{ fontWeight: "medium" }}>
-                Dados Externos
+                Redes e Dados Textuais
               </Typography>
               <Link color="text.secondary" variant="body2" href="/voyant.html">
                 Voyant Tools
@@ -204,7 +205,7 @@ export default function Footer() {
               width="100%"
               height="152"
               frameBorder="0"
-              allowfullscreen=""
+              allowfullScreen=""
               allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
               loading="lazy"
               style={{ borderRadius: "16px" }}
@@ -241,7 +242,7 @@ export default function Footer() {
             aria-label="Instagram"
             sx={{ alignSelf: "center" }}
           >
-            <InstagramIcon />
+            <InstagramIcon sx={{ color: blue[900] }} />
           </IconButton>
           <IconButton
             color="inherit"
@@ -251,7 +252,7 @@ export default function Footer() {
             target="_blank"
             sx={{ alignSelf: "center" }}
           >
-            <YouTubeIcon />
+            <YouTubeIcon sx={{ color: red[900] }} />
           </IconButton>
         </Stack>
       </Container>
