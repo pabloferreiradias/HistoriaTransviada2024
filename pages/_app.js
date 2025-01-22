@@ -9,6 +9,7 @@ import AppAppBar from "../src/marketing-page/components/AppAppBar";
 import Footer from "../src/marketing-page/components/Footer";
 import AppTheme from "../src/shared-theme/AppTheme";
 import Box from '@mui/material/Box';
+import Divider from '@mui/material/Divider';
 import {
   chartsCustomizations,
   dataGridCustomizations,
@@ -51,6 +52,7 @@ export default function MyApp(props) {
         >
           <Component {...pageProps} />
         </Box>
+        <Divider />
         <Footer />
       </AppTheme>
     </AppCacheProvider>

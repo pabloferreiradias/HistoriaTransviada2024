@@ -13,8 +13,8 @@ export default function Voyant(props) {
           display: "flex",
           flexDirection: "column",
           alignItems: "center",
-          pt: { xs: 14, sm: 20 },
-          pb: { xs: 8, sm: 12 },
+          pt: { xs: 10, sm: 16 },
+          pb: { xs: 0, sm: 0 },
         }}
       >
         <Stack
@@ -24,24 +24,37 @@ export default function Voyant(props) {
         >
           <Typography
             sx={{
-              textAlign: "center",
+              textAlign: "left",
               color: "text.secondary",
               width: "100%",
               fontSize: "18px",
-              marginTop: "32px",
+              marginTop: "0px",
               marginBottom: "32px",
             }}
           >
             O que nos mostram os dados textuais a partir das informações de
-            título, resumo e palavras chaves? Abaixo apresento algumas das
-            visualizações possíveis com esses dados das 240 teses e dissertações
-            a partir do Voyant Tools. Esse sítio "é um ambiente de leitura e
-            análise de texto baseado na web. Trata-se de um projeto acadêmico
-            que visa facilitar a leitura e práticas interpretativas para
-            estudantes e acadêmicos de humanidades digitais, bem como para o
-            público em geral." Abaixo você confere algumas das visualizações
-            disponíveis. Nessa primeira opção, apresento a ferramenta Cirrus que
-            nos mostra com uma nuvem com todas as palavras dos dados inseridos.
+            título, resumo e palavras chaves juntos? Abaixo apresento algumas
+            das visualizações possíveis com esses dados, entre 1994 e 2022,
+            utilizando a plataforma web de leitura e práticas interpretativas
+            em humanidades digitais, o <Link
+              href="https://voyant-tools.org/"
+              underline="none"
+              target="_blank"
+            >Voyant Tools.</Link>
+            <Typography
+              sx={{
+                textAlign: "left",
+                color: "text.secondary",
+                width: "100%",
+                fontSize: "18px",
+                marginTop: "18px",
+              }}
+            >
+              Abaixo você confere algumas das visualizações disponíveis. Nessa
+              primeira opção, apresento a ferramenta Cirrus que nos mostra com
+              uma nuvem com todas as palavras dos dados inseridos.
+            </Typography>
+
           </Typography>
           <iframe
             width="791px"
@@ -50,7 +63,7 @@ export default function Voyant(props) {
           ></iframe>
           <Typography
             sx={{
-              textAlign: "center",
+              textAlign: "left",
               color: "text.secondary",
               width: "100%",
               fontSize: "18px",
@@ -68,7 +81,7 @@ export default function Voyant(props) {
           ></iframe>
           <Typography
             sx={{
-              textAlign: "center",
+              textAlign: "left",
               color: "text.secondary",
               width: "100%",
               fontSize: "18px",
@@ -85,7 +98,7 @@ export default function Voyant(props) {
           ></iframe>
           <Typography
             sx={{
-              textAlign: "center",
+              textAlign: "left",
               color: "text.secondary",
               width: "100%",
               fontSize: "18px",
@@ -102,7 +115,7 @@ export default function Voyant(props) {
           ></iframe>
           <Typography
             sx={{
-              textAlign: "center",
+              textAlign: "left",
               color: "text.secondary",
               width: "100%",
               fontSize: "18px",
@@ -123,7 +136,7 @@ export default function Voyant(props) {
           ></iframe>
           <Typography
             sx={{
-              textAlign: "center",
+              textAlign: "left",
               color: "text.secondary",
               width: "100%",
               fontSize: "18px",
@@ -142,12 +155,15 @@ export default function Voyant(props) {
             src="https://voyant-tools.org/?panels=cirrus%2Ccollocatesgraph%2Ctrends%2Cdreamscape%2Cdocumentterms&amp;corpus=231e45ac017e1bd6e778d7f62a9c6842"
           ></iframe>
           <Typography
+          borderColor="primary.main"
+          border={2}
+          p={1}
             sx={{
               textAlign: "center",
               color: "text.secondary",
-              width: "100%",
               fontSize: "12px",
               marginTop: "64px",
+              marginBottom: "32px",
             }}
           >
             Dados atualizados em 28/06/2023

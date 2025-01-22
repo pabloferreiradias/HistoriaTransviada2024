@@ -13,8 +13,8 @@ export default function Orientadores(props) {
           display: "flex",
           flexDirection: "column",
           alignItems: "center",
-          pt: { xs: 14, sm: 20 },
-          pb: { xs: 8, sm: 12 },
+          pt: { xs: 10, sm: 16 },
+          pb: { xs: 0, sm: 0 },
         }}
       >
         <Stack
@@ -24,11 +24,11 @@ export default function Orientadores(props) {
         >
           <Typography
             sx={{
-              textAlign: "center",
+              textAlign: "left",
               color: "text.secondary",
               width: "100%",
               fontSize: "18px",
-              marginTop: "32px",
+              marginTop: "0px",
             }}
           >
             Quem são as pessoas pesquisadoras e/ou docentes que mais orientam? E
@@ -38,42 +38,21 @@ export default function Orientadores(props) {
           </Typography>
           <Typography
             sx={{
-              textAlign: "center",
+              textAlign: "left",
               color: "text.secondary",
               width: "100%",
               fontSize: "18px",
               marginTop: "16px",
+              marginBotton: "16px",
             }}
           >
-            Visualize a rede de orientadores e bancas nesse gráfico interativo
-            gerado no Gephi.
-          </Typography>
-          <Typography
-            sx={{
-              textAlign: "center",
-              color: "text.secondary",
-              width: "100%",
-              fontSize: "18px",
-              marginTop: "16px",
-            }}
-          >
-            Os nós mais densos são aqueles que tem uma maior importância na
-            rede, por serem orientadores e/ou participantes de bancas mais
-            vezes.
-          </Typography>
-          <Typography
-            sx={{
-              textAlign: "center",
-              color: "text.secondary",
-              width: "100%",
-              fontSize: "18px",
-              marginTop: "16px",
-            }}
-          >
-            As cores indicam as comunidades que se formam dentro dessa rede,
-            permitindo reconhecer pequenos grupos que se aliam e se conectam,
-            mas também observar aquelas comunidades periféricas, que não se
-            ligam às demais
+            Visualize a rede de orientadores e bancas nesse gráfico interativo gerado
+            no software de exploração de redes, o <Link
+              href="https://gephi.org/"
+              underline="none"
+              target="_blank"
+            >Gephi.</Link><br />
+            Os nós mais densos são aqueles que tem uma maior importância na rede, por serem orientadores e/ou participantes de bancas mais vezes. As cores indicam as comunidades que se formam dentro dessa rede, permitindo reconhecer pequenos grupos que se aliam e se conectam, mas também observar aquelas comunidades periféricas, que não se ligam às demais.
           </Typography>
           <iframe
             width="800px"
@@ -85,10 +64,13 @@ export default function Orientadores(props) {
           ></iframe>
           <Typography
             sx={{
-              textAlign: "center",
+              textAlign: "left",
               color: "text.secondary",
               width: "100%",
               fontSize: "18px",
+              marginBottom: '0px',
+              paddingBottom: '0px',
+              marginTop: "64px",
             }}
           >
             Caso deseje baixar os dados para suas próprias análises estão
@@ -96,25 +78,57 @@ export default function Orientadores(props) {
             abaixo:
           </Typography>
           <Typography
+            borderColor="primary.main"
+            border={2}
+            p={2}
             sx={{
               textAlign: "center",
               color: "text.secondary",
               width: "100%",
-              marginTop: "64px",
+              marginTop: "0px",
             }}
           >
-            CANABARRO, Ronald, 2024, "Orientações e bancas de avaliação das teses
-            e dissertações da historiografia das dissidências sexuais e
-            desobediências de gênero na pós-graduação em História no Brasil -
-            1994-2022",
-            <Link
+            Orientações e bancas de avaliação das teses e dissertações da historiografia 
+            das 	dissidências sexuais e desobediências de gênero na pós-graduação em 
+            História no 	Brasil – 1994-2022. Disponível em: <Link
               href="https://hdl.handle.net/10438.3/FK2/DXSEBY"
               target="_blank"
               rel="noreferrer noopener"
             >
-              https://hdl.handle.net/10438.3/FK2/DXSEBY
+              https://hdl.handle.net/10438.3/FK2/DXSEBY.
             </Link>
-            , FGV, V1
+          </Typography>
+          <Typography
+            sx={{
+              textAlign: "left",
+              color: "text.secondary",
+              width: "100%",
+              fontSize: "18px",
+              marginTop: "64px",
+            }}
+          >
+            Caso queira conhecer uma análise sobre essa rede de intelectuais, acesse o artigo que escrevi com a professora Maria José Afanador-Lach, publicado na Revista LaPalabra, núm. 48, de 2024, número especial: Literatura y humanidades digitales e inteligencia artificial. 
+          </Typography>
+          <Typography
+            borderColor="primary.main"
+            border={2}
+            p={2}
+            sx={{
+              textAlign: "center",
+              color: "text.secondary",
+              width: "100%",
+              marginTop: "0px",
+              marginBottom: "32px",
+            }}
+          >
+            Historia Transviada e suas comunidades de intelectuais - uma paisagem 	historiográfica a partir da análise de redes sociais. Disponível em: 
+            <Link
+              href="https://revistas.uptc.edu.co/index.php/la_palabra/article/view/18245"
+              target="_blank"
+              rel="noreferrer noopener"
+            >
+              https://revistas.uptc.edu.co/index.php/la_palabra/article/view/18245.
+            </Link>
           </Typography>
         </Stack>
       </Container>

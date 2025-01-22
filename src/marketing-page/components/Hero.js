@@ -6,7 +6,6 @@ import Link from "@mui/material/Link";
 import Stack from "@mui/material/Stack";
 import Typography from "@mui/material/Typography";
 import { useTheme } from "@mui/material/styles";
-import Divider from '@mui/material/Divider';
 
 export default function Hero() {
   const theme = useTheme();
@@ -137,7 +136,6 @@ export default function Hero() {
           </Typography>
         </Stack>
       </Container>
-      <Divider />
     </Box>
   );
 }

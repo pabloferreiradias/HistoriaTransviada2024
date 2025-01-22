@@ -2,6 +2,7 @@ import * as React from "react";
 import Box from "@mui/material/Box";
 import Container from "@mui/material/Container";
 import Stack from "@mui/material/Stack";
+import Typography from "@mui/material/Typography";
 import { useTheme } from "@mui/material/styles";
 
 export default function Entrevistas(props) {
@@ -83,8 +84,8 @@ export default function Entrevistas(props) {
           display: "flex",
           flexDirection: "column",
           alignItems: "center",
-          pt: { xs: 14, sm: 20 },
-          pb: { xs: 8, sm: 12 },
+          pt: { xs: 10, sm: 16 },
+          pb: { xs: 0, sm: 0 },
         }}
       >
         <Stack
@@ -92,15 +93,24 @@ export default function Entrevistas(props) {
           useFlexGap
           sx={{ alignItems: "center", width: "100%" }}
         >
+          <Typography
+            variant="h2"
+          >
+            Entrevistas
+          </Typography>
+          <Typography
+            sx={{
+              textAlign: "left",
+              color: "text.secondary",
+              width: "100%",
+              fontSize: "18px",
+              marginTop: "0px",
+              marginBottom: "36px",
+            }}
+          >
+            Para a realização da pesquisa, conversei com dez pessoas pesquisadoras da área sobre as motivações, as dificuldades e outros detalhes sobre a feitura de suas teses e dissertações. Todas estão disponíveis aqui e no canal do Youtube.
+          </Typography>
           <div>
-            <h1
-              style={{
-                color: theme.palette.mode === "light" ? "#000" : "#FFF",
-                textAlign: "center",
-              }}
-            >
-              Entrevistas
-            </h1>
             <ul
               style={{
                 listStyle: "none",

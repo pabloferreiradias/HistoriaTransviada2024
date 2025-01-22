@@ -214,6 +214,7 @@ export default function TesesTable({
           onClick={handleExportData}
           startIcon={<FileDownloadIcon />}
         >
+          Baixar Tabela
         </Button>
       </Box>
     ),
