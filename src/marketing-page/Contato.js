@@ -1,9 +1,6 @@
 import * as React from "react";
-import Link from "@mui/material/Link";
 import Box from "@mui/material/Box";
 import Container from "@mui/material/Container";
-import Stack from "@mui/material/Stack";
-import Typography from "@mui/material/Typography";
 import JotformEmbed from 'react-jotform-embed';
 
 export default function Contato(props) {

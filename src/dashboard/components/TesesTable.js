@@ -106,6 +106,7 @@ export default function TesesTable({
         header: "Palavras-chave",
         enableHiding: true, //disable a feature for this column
         enableColumnFilter: false,
+        enableGlobalFilter: true,
       },
       {
         accessorKey: "resumo", //simple recommended way to define a column
@@ -312,6 +313,8 @@ export default function TesesTable({
       unpin: "Desfixar",
       unpinAll: "Desfixar tudo",
     },
+    enableGlobalFilterModes: true, //enable the user to choose between multiple search filter modes
+    globalFilterFn: 'contains',
     onGlobalFilterChange: handleFilterChange,
     onColumnFiltersChange: handleColumnFiltersChange,
     state: { globalFilter, columnFilters },
