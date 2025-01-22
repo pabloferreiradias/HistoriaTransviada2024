@@ -231,6 +231,69 @@ export default function Footer() {
         sx={{
           display: "flex",
           flexDirection: "row",
+          alignItems: "left",
+          gap: { xs: 4, sm: 8 },
+          pt: { xs: 4, sm: 4 },
+          textAlign: { sm: "center", md: "left" },
+        }}
+      >
+        <Stack
+          direction="column"
+          spacing={1}
+          useFlexGap
+          sx={{
+            justifyContent: "right",
+            color: "text.secondary",
+            width: "50%",
+          }}
+        >
+          <Typography variant="h6" sx={{ fontWeight: "medium" }}>
+            Nota
+          </Typography>
+          <Typography variant="body2" sx={{ fontWeight: "medium" }}>
+            Todo o conteúdo aqui disposto está presente em plataformas com informações públicas, não ferindo assim nenhuma legislação sobre privacidade.
+          </Typography>
+        </Stack>
+        <Stack
+          direction="column"
+          spacing={1}
+          useFlexGap
+          sx={{
+            justifyContent: "right",
+            color: "text.secondary",
+            width: "50%",
+          }}
+        >
+          <Typography variant="body2" sx={{ fontWeight: "medium" }}>
+            Licença de uso e compartilhamento
+          </Typography>
+          <Link
+            href="http://creativecommons.org/licenses/by-sa/4.0/"
+            underline="none"
+            target="_blank"
+          >
+            <img
+              srcSet={`${`img/creative.png`}`}
+              src={`${`img/creative.png`}`}
+              alt={"Creative Commons Atribuição-CompartilhaIgual 4.0 Internacional"}
+              loading="lazy"
+              style={{ objectFit: "contain" }}
+              width={"80px"}
+            />
+          </Link>
+          <Typography variant="body2" sx={{ fontWeight: "medium" }}>
+            Esta obra possui uma Licença <Link
+              href="http://creativecommons.org/licenses/by-sa/4.0/"
+              underline="none"
+              target="_blank"
+            >Creative Commons Atribuição-CompartilhaIgual 4.0 Internacional</Link>
+          </Typography>
+        </Stack>
+      </Container>
+      <Container
+        sx={{
+          display: "flex",
+          flexDirection: "row",
           alignItems: "center",
           gap: { xs: 4, sm: 8 },
           py: { xs: 8, sm: 10 },

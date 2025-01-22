@@ -6,6 +6,7 @@ import Link from "@mui/material/Link";
 import Stack from "@mui/material/Stack";
 import Typography from "@mui/material/Typography";
 import { useTheme } from "@mui/material/styles";
+import Divider from '@mui/material/Divider';
 
 export default function Hero() {
   const theme = useTheme();
@@ -42,7 +43,7 @@ export default function Hero() {
               color: "text.secondary",
               width: "100%",
               fontSize: "18px",
-              marginTop: "64px",
+              marginTop: "32px",
             }}
           >
             Está chegando agora? Aqui você encontra uma curadoria de dados de
@@ -78,7 +79,14 @@ export default function Hero() {
             >
               Instagram
             </Link>
-            .
+            . <br />
+            Temos também um vídeo explicativo sobre o funcionamento das ferramentas do site, <Link
+              href="https://www.youtube.com/@historiatransviada"
+              target="_blank"
+              rel="noreferrer noopener"
+            >
+              clique aqui.
+            </Link>
           </Typography>
           <Typography
             sx={{
@@ -111,6 +119,9 @@ export default function Hero() {
             .
           </Typography>
           <Typography
+            borderColor="primary.main"
+            border={2}
+            p={2}
             sx={{
               textAlign: "center",
               color: "text.secondary",
@@ -126,6 +137,7 @@ export default function Hero() {
           </Typography>
         </Stack>
       </Container>
+      <Divider />
     </Box>
   );
 }
