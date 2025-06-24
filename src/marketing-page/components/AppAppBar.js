@@ -78,10 +78,6 @@ export default function AppAppBar() {
           <Box
             sx={{ flexGrow: 1, display: "flex", alignItems: "center", px: 0 }}
           >
-            <Button variant="text" color="info" href="/">
-              Home
-            </Button>
-
             <Box sx={{ display: { xs: "none", md: "flex" } }}>
               <Button variant="text" color="info" size="small" href="/dashboad.html">
                 Dashboad de Pesquisas
@@ -165,6 +161,9 @@ export default function AppAppBar() {
                   </Link>
                 </MenuItem>
               </Menu>
+              <Button variant="text" color="info" size="small" href="/contribua.html">
+                Contribua
+              </Button>
               <Button
                 color="primary"
                 variant="contained"
@@ -276,11 +275,19 @@ export default function AppAppBar() {
                 <MenuItem>
                   <Link
                     underline="none"
+                    href="/contribua.html">
+                    Contribua
+                  </Link>
+                </MenuItem>
+                <MenuItem>
+                  <Link
+                    underline="none"
                     href="mailto:historiatransviada@gmail.com"
                   >
                     Contato
                   </Link>
                 </MenuItem>
+                
               </Box>
             </Drawer>
           </Box>

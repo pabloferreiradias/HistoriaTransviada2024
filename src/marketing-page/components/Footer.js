@@ -203,6 +203,9 @@ export default function Footer() {
               <Link color="text.secondary" variant="body2" href="/autoria.html">
                 Autoria
               </Link>
+              <Link color="text.secondary" variant="body2" href="/contribua.html">
+                Contribua
+              </Link>
             </Box>
           </Box>
           <Box

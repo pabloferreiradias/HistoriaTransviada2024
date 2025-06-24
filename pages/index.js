@@ -1,8 +1,8 @@
 import * as React from 'react';
-import HomePage from '../src/marketing-page/HomePage';
+import Dashboard from '../src/dashboard/Dashboard';
 
 export default function Index() {
   return (
-        <HomePage />
+        <Dashboard />
   );
 }
