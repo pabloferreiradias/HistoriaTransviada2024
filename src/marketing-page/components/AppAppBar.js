@@ -16,6 +16,7 @@ import Link from "@mui/material/Link";
 import InstagramIcon from "@mui/icons-material/Instagram";
 import YouTubeIcon from "@mui/icons-material/YouTube";
 import { red, blue } from '@mui/material/colors';
+import { useTheme } from "@mui/material/styles";
 
 const StyledToolbar = styled(Toolbar)(({ theme }) => ({
   display: "flex",
@@ -62,6 +63,8 @@ export default function AppAppBar() {
     setAnchorEl3(null);
   };
 
+  const theme = useTheme();
+
   return (
     <AppBar
       position="fixed"
@@ -76,24 +79,48 @@ export default function AppAppBar() {
       <Container maxWidth="lg">
         <StyledToolbar variant="dense" disableGutters>
           <Box
-            sx={{ flexGrow: 1, display: "flex", alignItems: "center", px: 0 }}
+            sx={{
+              flexGrow: 1,
+              display: "flex",
+              alignItems: "center",
+              px: 0,
+              alignContent: "center",
+            }}
           >
-            <Box sx={{ display: { xs: "none", md: "flex" } }}>
-              <Button variant="text" color="info" size="small" href="/dashboad.html">
-                Dashboad de Pesquisas
+            <Box
+              sx={{
+                width: "100%",
+                display: { xs: "none", md: "flex" },
+                alignItems: "center",
+                justifyContent: "space-between",
+              }}
+            >
+              <img
+                src={
+                  theme.palette.mode === "light"
+                    ? `img/logo.png`
+                    : `img/capa_youtube_cut.png`
+                }
+                alt={"Historia Transviada"}
+                loading="lazy"
+                width={"100px"}
+              />
+              
+              <Button variant="text" color="info" size="large" href="/dashboad.html">
+                HOME
               </Button>
 
               <Button
                 variant="text"
                 color="info"
-                size="small"
+                size="large"
                 id="dados-externos-button"
                 aria-controls={open2 ? "dados-externos-menu" : undefined}
                 aria-haspopup="true"
                 aria-expanded={open2 ? "true" : undefined}
                 onClick={handleClick}
               >
-                Redes e Dados Textuais
+                REDES E DADOS TEXTUAIS
               </Button>
               <Menu
                 id="dados-externos-menu"
@@ -106,17 +133,17 @@ export default function AppAppBar() {
               >
                 <MenuItem onClick={handleClose}>
                   <Link underline="none" href="/voyant.html">
-                    Voyant Tools
+                    VOYANT TOOLS
                   </Link>
                 </MenuItem>
                 <MenuItem onClick={handleClose}>
                   <Link underline="none" href="/orientadores.html">
-                    Rede de Orientadores e Bancas
+                    REDE DE ORIENTADORES E BANCAS
                   </Link>
                 </MenuItem>
                 <MenuItem onClick={handleClose}>
                   <Link underline="none" href="/citados.html">
-                    Rede de Autorias Citadas
+                    REDE DE AUTORIAS CITADAS
                   </Link>
                 </MenuItem>
               </Menu>
@@ -124,22 +151,34 @@ export default function AppAppBar() {
               <Button
                 variant="text"
                 color="info"
-                size="small"
+                size="large"
                 href="/entrevistas.html"
               >
-                Entrevistas
+                ENTREVISTAS
               </Button>
+
+              {/* <img
+                src={
+                  theme.palette.mode === "light"
+                    ? `img/logo.png`
+                    : `img/capa_youtube_cut.png`
+                }
+                alt={"Historia Transviada"}
+                loading="lazy"
+                width={"100px"}
+              /> */}
+
               <Button
                 variant="text"
                 color="info"
-                size="small"
+                size="large"
                 id="sobre-button"
                 aria-controls={open3 ? "sobre-menu" : undefined}
                 aria-haspopup="true"
                 aria-expanded={open3 ? "true" : undefined}
                 onClick={handleClick3}
               >
-                Sobre
+                SOBRE
               </Button>
               <Menu
                 id="sobre-menu"
@@ -152,58 +191,49 @@ export default function AppAppBar() {
               >
                 <MenuItem onClick={handleClose3}>
                   <Link underline="none" href="/projeto.html">
-                    O Projeto
+                    O PROJETO
                   </Link>
                 </MenuItem>
                 <MenuItem onClick={handleClose3}>
                   <Link underline="none" href="/autoria.html">
-                    A Autoria
+                    A AUTORIA
                   </Link>
                 </MenuItem>
               </Menu>
-              <Button variant="text" color="info" size="small" href="/contribua.html">
-                Contribua
+              <Button variant="text" color="info" size="large" href="/contribua.html">
+                CONTRIBUA
               </Button>
-              <Button
-                color="primary"
-                variant="contained"
-                size="small"
-                href="/contato.html"
-                sx={{ marginLeft: "16px" }}
-              >
-                Contato
-              </Button>
-            </Box>
-          </Box>
-          <Box
-            sx={{
-              display: { xs: "none", md: "flex" },
-              gap: 1,
-              alignItems: "center",
-            }}
-          >
-            <IconButton
-              color="inherit"
-              size="small"
-              target="_blank"
-              href="https://www.instagram.com/historiatransviada/"
-              aria-label="Instagram"
-              sx={{ alignSelf: "center" }}
-            >
-              <InstagramIcon sx={{ color: blue[900] }} />
-            </IconButton>
-            <IconButton
-              color="inherit"
-              size="small"
-              target="_blank"
-              href="https://www.youtube.com/@historiatransviada"
-              aria-label="Youtube"
-              sx={{ alignSelf: "center" }}
-            >
-              <YouTubeIcon sx={{ color: red[900] }} />
-            </IconButton>
 
-            <ColorModeIconDropdown />
+              <Button variant="text" color="info" size="large" href="/contato.html">
+                CONTATO
+              </Button>
+
+              <IconButton
+                color="inherit"
+                size="large"
+                target="_blank"
+                href="https://www.instagram.com/historiatransviada/"
+                aria-label="Instagram"
+                sx={{ alignSelf: "center" }}
+              >
+                <InstagramIcon sx={{ color: blue[900] }} />
+              </IconButton>
+              <IconButton
+                color="inherit"
+                size="large"
+                target="_blank"
+                href="https://www.youtube.com/@historiatransviada"
+                aria-label="Youtube"
+                sx={{ alignSelf: "center" }}
+              >
+                <YouTubeIcon sx={{ color: red[900] }} />
+              </IconButton>
+
+              <ColorModeIconDropdown />
+
+            </Box>
+
+
           </Box>
           <Box sx={{ display: { xs: "flex", md: "none" }, gap: 1 }}>
             <ColorModeIconDropdown size="medium" />
@@ -287,7 +317,7 @@ export default function AppAppBar() {
                     Contato
                   </Link>
                 </MenuItem>
-                
+
               </Box>
             </Drawer>
           </Box>

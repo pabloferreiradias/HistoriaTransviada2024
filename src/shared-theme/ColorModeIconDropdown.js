@@ -48,7 +48,7 @@ export default function ColorModeIconDropdown(props) {
         data-screenshot="toggle-mode"
         onClick={handleClick}
         disableRipple
-        size="small"
+        size="large"
         aria-controls={open ? 'color-scheme-menu' : undefined}
         aria-haspopup="true"
         aria-expanded={open ? 'true' : undefined}
