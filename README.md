@@ -30,8 +30,6 @@ O projeto nasceu como parte de uma pesquisa de doutorado no Programa de Pós-Gra
 
 ## 🛠️ Tecnologias utilizadas
 
-> (Preencha conforme o projeto — exemplo abaixo)
-
 * Frontend: Next.js e React.js
 * Outras ferramentas: mineração textual, scripts de processamento de dados
 
