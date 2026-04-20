@@ -1,49 +1,65 @@
-# Material UI - Next.js Pages Router example
+# História Transviada
 
-## How to use
+🌐 Acesse: [https://historiatransviada.com/](https://historiatransviada.com/)
 
-Download the example [or clone the repo](https://github.com/mui/material-ui):
+## 📖 Sobre o projeto
 
-<!-- #default-branch-switch -->
+**História Transviada** é um espaço para conhecer, pesquisar, visualizar e divulgar a História a partir das pesquisas sobre dissidências sexuais e desobediências de gênero.
 
-```bash
-curl https://codeload.github.com/mui/material-ui/tar.gz/master | tar -xz --strip=2  material-ui-master/examples/material-ui-nextjs-pages-router
-cd material-ui-nextjs-pages-router
-```
+O projeto reúne e organiza dados sobre teses e dissertações defendidas nos programas de pós-graduação em História no Brasil que tratam desses temas. Os trabalhos foram identificados por meio de técnicas de mineração textual e estão sistematizados em formatos que permitem visualizações, buscas e geração de gráficos para análises.
 
-Install it and run:
+O objetivo é duplo:
+
+* Oferecer uma ferramenta de apoio a novas pesquisas acadêmicas
+* Contribuir para a construção de uma memória historiográfica sobre esses temas, ainda marcados por silenciamentos e lacunas
+
+Os dados foram obtidos a partir de mineração textual em fontes públicas (como o Catálogo da CAPES e repositórios digitais de universidades), analisados e organizados com critérios temáticos e metodológicos. Eles podem ser reutilizados ou remixados, desde que a fonte seja citada.
+
+O projeto nasceu como parte de uma pesquisa de doutorado no Programa de Pós-Graduação em História, Política e Bens Culturais da FGV-CPDOC (Rio de Janeiro), e atualmente segue como um Projeto de Extensão da UFRJ.
+
+---
+
+## 🚀 Funcionalidades
+
+* 🔍 Busca por teses e dissertações
+* 📊 Visualização de dados e gráficos
+* 🧠 Exploração de temas relacionados a gênero e sexualidade na historiografia
+* 📚 Base de dados estruturada para pesquisa acadêmica
+
+---
+
+## 🛠️ Tecnologias utilizadas
+
+> (Preencha conforme o projeto — exemplo abaixo)
+
+* Frontend: Next.js e React.js
+* Outras ferramentas: mineração textual, scripts de processamento de dados
+
+---
+
+## 📦 Como rodar o projeto localmente
 
 ```bash
 npm install
 npm run dev
 ```
 
-or:
+## 📄 Licença
 
-<!-- #default-branch-switch -->
+Este projeto utiliza dados públicos e incentiva sua reutilização, desde que a fonte seja devidamente citada.
 
-[![Edit on StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/mui/material-ui/tree/master/examples/material-ui-nextjs-pages-router)
+(Adicione aqui a licença do projeto, se houver)
 
-[![Edit on CodeSandbox](https://codesandbox.io/static/img/play-codesandbox.svg)](https://codesandbox.io/p/sandbox/github/mui/material-ui/tree/master/examples/material-ui-nextjs-pages-router)
+---
 
-## The idea behind the example
+## 👤 Autor
 
-**Note:** This example is set up to use the Next.js Pages Router.
-As of Next.js 13.4, the newer App Router pattern is stable.
-We recommend starting new projects with the [Material UI with Next.js (App Router) example](https://github.com/mui/material-ui/tree/master/examples/material-ui-nextjs) unless you need (or prefer) the Pages Router.
+Desenvolvido por **Pablo Dias**
 
-The project uses [Next.js](https://github.com/vercel/next.js), which is a framework for server-rendered React apps.
-It includes `@mui/material` and its peer dependencies, including [Emotion](https://emotion.sh/docs/introduction), the default style engine in Material UI v6.
-If you prefer, you can [use styled-components instead](https://mui.com/material-ui/integrations/interoperability/#styled-components).
+* GitHub: [https://github.com/pabloferreiradias](https://github.com/pabloferreiradias)
 
-## The Link component
+---
 
-The [example folder](https://github.com/mui/material-ui/tree/HEAD/examples/material-ui-nextjs-pages-router) provides an adapter for the use of [Next.js's Link component](https://nextjs.org/docs/pages/api-reference/components/link) with Material UI.
-More information [in the documentation](https://mui.com/material-ui/integrations/routing/#next-js-pages-router).
+## 💡 Observações
 
-## What's next?
-
-<!-- #default-branch-switch -->
-
-You now have a working example project.
-You can head back to the documentation and continue by browsing the [templates](https://mui.com/material-ui/getting-started/templates/) section.
+Este projeto possui forte caráter acadêmico e social, contribuindo para dar visibilidade a pesquisas historicamente marginalizadas dentro da historiografia brasileira.
