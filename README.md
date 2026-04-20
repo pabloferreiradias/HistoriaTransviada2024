@@ -46,8 +46,6 @@ npm run dev
 
 Este projeto utiliza dados públicos e incentiva sua reutilização, desde que a fonte seja devidamente citada.
 
-(Adicione aqui a licença do projeto, se houver)
-
 ---
 
 ## 👤 Autor
