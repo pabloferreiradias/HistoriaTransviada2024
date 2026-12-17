@@ -5691,8 +5691,794 @@ export const Teses = [
     palavras_chaves: "Memórias;lesbianas;movimento lésbico-feminista;ditadura civil-militar brasileira;redemocratização",
     resumo: "O presente trabalho tem como objetivo analisar o impacto da ditadura civil-militar brasileira para as mulheres que se interessavam e/ou se relacionavam romanticamente com outras mulheres [...]",
     link_de_acesso: "Clique Aqui."
+  },
+  {
+    id: 291,
+    autoria: "ARANTES, Geovana Carla Santana",
+    titulo_trabalho:
+      "Sexualidades e gêneros dissidentes no ensino de História: a luta contra a LGBTQIAPN+fobia por meio das “brechas” na BNCC (9° ano/EF II)",
+    grau_academico: "Mestrado",
+    universidade_sigla: "UFCAT",
+    universidade_nome: "Universidade Federal de Catalão",
+    estado: "GO",
+    data_defesa: "2024-06-24",
+    cidade: "Catalão",
+    regiao: "CENTRO-OESTE",
+    orientacao: "Lilian Marta Grisolio",
+    palavras_chaves:
+      "Ensino de História, Consciência histórica, Sexualidades e gêneros dissidentes, Direitos humanos, LGBTQIAPN+",
+    resumo:
+      "Esta pesquisa objetiva analisar as sexualidades e gêneros dissidentes no Ensino de História, pensando a disciplina como espaço-tempo possível de articular discussões fundamentais para o cumprimento dos Direitos Humanos. O estudo proposto realiza uma análise crítica de duas unidades temáticas na Base Nacional Comum Curricular - BNCC, especificamente no nono ano do ensino fundamental II. Pautando na análise crítica das unidades temáticas da BNCC, conceitos fundamentais como sexualidades dissidentes, identidades de gênero e orientações sexuais, foram trabalhados pensando no Ensino de História (RÜSEN) na construção da consciência histórica e desenvolvimento de um currículo antinormativo (NUNES, 2020). As análises realizadas contribuíram para a construção de um material de apoio pedagógico em formato de ebook, a fim de, incluir as sexualidades e gêneros dissidentes nas aulas de História, observando os direitos da comunidade LGBTQIAPN+ - Lésbicas, Gays, Bissexuais, Transsexuais, Travestis, Queer, Interssexuais, Assexuais, Pansexuais, não-binarie -. O produto final é constituído por propostas de oficinas pedagógicas (BARCA, 2004) pensadas para serem desenvolvidas em sala de aula como ferramenta de enfrentamento contra a LGBTQIAPN+fobia.",
+    link_de_acesso: "Sem Link",
+  },
+  {
+    id: 292,
+    autoria: "BAPTISTTELLA, Lia Maura Carelli",
+    titulo_trabalho:
+      "Narrativas históricas de opressões e resistências lésbicas e ensino de história",
+    grau_academico: "Mestrado",
+    universidade_sigla: "UFPE",
+    universidade_nome: "Universidade Federal de Pernambuco",
+    estado: "PE",
+    data_defesa: "2024-08-09",
+    cidade: "Recife",
+    regiao: "NORDESTE",
+    orientacao: "Andréa Giordanna Araujo da Silva",
+    palavras_chaves:
+      "Ensino da História; Histórias das Mulheres Lésbicas; Educação e Sexualidade; Gênero; Núcleos de Gênero; Material Paradidático.",
+    resumo:
+      "A pesquisa explora as narrativas de opressões e resistências de lésbicas no Ensino de História. Por meio de uma análise documental e bibliográfica, o estudo investiga as experiências de mulheres lésbicas no Brasil, assim como os debates sobre suas histórias nos espaços escolares. A pesquisa problematiza a ausência de representações de relacionamentos dissidentes da heteronormatividade nas aulas de História, destacando a importância de incluir discussões sobre gênero e sexualidade no ambiente escolar. A base teórica incorpora discursos feministas e pósestruturalistas, com foco nos conceitos de gênero e sexualidade, especialmente nas obras de Judith Butler (1990), Adrienne Rich (1982), Monique Wittig (1980), Paul Preciado (2010) e Jules Falquet (2012). Também são consideradas as contribuições de estudiosos da educação, como Guacira Lopes Louro (1997), Junqueira (2009) e Seffner (2020), que ampliam o debate sobre o papel da escola na abordagem das sexualidades. Além disso, a pesquisa examina os Núcleos de Estudo de Gênero e Combate à Violência Contra a Mulher de Pernambuco, presentes em diversas escolas públicas da Educação Básica, entendendo-os como espaços de resistência e acolhimento para a comunidade LGBTQIAPN+. A metodologia inclui análise bibliográfica e de periódicos dos anos 1980 para o estudo das narrativas lésbicas no Brasil, além de conteúdos imagéticos e escritos das redes sociais para o estudo dos núcleos. A pesquisa conclui a existência de um grande hiato nas narrativas históricas no âmbito escolar que representem identidades não hegemônicas, o que enfraquece a inclusão e a diversidade. Como produto final, com o objetivo de contribuir para o preenchimento dessa lacuna, foi desenvolvido um livro paradidático que narra as histórias de mulheres lésbicas que desafiaram normas históricas, destinado especialmente a estudantes do Ensino Médio, em âmbito nacional.",
+    link_de_acesso: "Sem Link",
+  },
+  {
+    id: 293,
+    autoria: "BIGONHA, Julia Condé Belli",
+    titulo_trabalho:
+      "Desejos julgados: a acusação de sodomia contra mulheres pela inquisição na Bahia Colonial (1591-1593).",
+    grau_academico: "Mestrado",
+    universidade_sigla: "UFSJ",
+    universidade_nome: "Universidade Federal de São João del-Rei",
+    estado: "MG",
+    data_defesa: "2025-02-27",
+    cidade: "São João del-Rei",
+    regiao: "SUDESTE",
+    orientacao: "Não disponível",
+    palavras_chaves: "nao disponivel",
+    resumo:
+      "O presente trabalho busca compreender e analisar as mulheres processadas por sodomia na primeira visitação inquisitorial as partes do Brasil, partindo a ótica dos estudos de gênero colaborando assim para a construção da história das mulheres no Brasil colônia. A sodomia, apesar de ser um delito pensado a partir de corpos masculinos que gerava uma série de incompatibilidades ao corpo feminino, foi utilizado como termo para julgar relações homoeróticas feminina. A definição problemática do delito de sodomia fez com que muitas mulheres escapassem das garras inquisitoriais tendo suas relações homoafetivas compreendidas como molícies. A perseguição ao delito também fez parte da empreitada colonizadora portuguesa de expansão do reino e da fé católica, nesse sentido a igreja católica buscou formas de controlar as ações e corpos de seus fiéis respaldados pela moralidade cristã. Para compreender tais práticas foram analisadas a documentação inquisitorial produzida pela expedição do licenciado Heitor Furtado de Mendonça, na sua etapa baiana - 1591-1593 - particularmente as denúncias contra mulheres que geraram processos por tais práticas, totalizando cinco mulheres processadas.",
+    link_de_acesso: "Sem Link",
+  },
+  {
+    id: 294,
+    autoria: "BOBEDA, Thiago de Souza",
+    titulo_trabalho: "Gênero e ensino de história: um diálogo possível?",
+    grau_academico: "Mestrado",
+    universidade_sigla: "UEMS",
+    universidade_nome: "Universidade Estadual de Mato Grosso do Sul",
+    estado: "MS",
+    data_defesa: "2024-09-02",
+    cidade: "Campo Grande",
+    regiao: "CENTRO-OESTE",
+    orientacao: "Deni Ireneu Alfaro Rubbo",
+    palavras_chaves: "Ensino de História; Gênero; Feminismo; Masculinidades.",
+    resumo:
+      "Este trabalho apresenta uma reflexão teórica sobre os estudos de gênero e sexualidade e sua relação com o ensino de História. A pesquisa considera a escola como um espaço de produção de conhecimento e, nesse contexto, defende a relevância de incorporar o debate sobre gênero e sexualidade no ambiente escolar. A análise evidencia que, além de um diálogo possível, os estudos de gênero em articulação com o ensino de História trazem questões urgentes, necessárias e imprescindíveis, especialmente no contexto do tempo presente. Discute-se, ainda, que a escola deve ser um espaço plural e inclusivo, livre de misoginias, homofobias e violências. Ao longo da dissertação, apresenta-se uma discussão sobre a produção social das identidades e diferenças, bem como o papel que a escola e o ensino de História desempenham — ou deveriam desempenhar — frente às diversidades. O estudo também aborda elementos históricos sobre a história das mulheres e as discussões acerca de gênero. Um aspecto central da pesquisa é a ênfase no combate às masculinidades tóxicas no ensino de História, fundamentado no conceito de “masculinidades hegemônicas”. Para a realização do trabalho, foram selecionados importantes estudos científicos, além de autores e autoras de referência nas áreas de gênero, sexualidade e ensino de História, entre outras abordagens relevantes. Por fim, é apresentada uma proposta de produto didático: um modelo de Unidade Curricular voltado à inclusão no catálogo de Itinerários Formativos do Ensino Médio da rede estadual de ensino do Mato Grosso do Sul.",
+    link_de_acesso: "Sem Link",
+  },
+  {
+    id: 295,
+    autoria: "BRANDÃO, Laura Lene Lima",
+    titulo_trabalho:
+      "Era necessário falar com o corpo, tão gastas ficaram as palavras: políticas do corpo sexuado durante a ditadura civil-militar no Brasil.",
+    grau_academico: "Mestrado",
+    universidade_sigla: "UFPI",
+    universidade_nome: "Universidade Federal do Piauí",
+    estado: "PI",
+    data_defesa: "2024-03-25",
+    cidade: "Teresina",
+    regiao: "NORDESTE",
+    orientacao: "Elizangela Barbosa Cardoso",
+    palavras_chaves:
+      "Corpo sexuado. Gênero. Sexualidade. Juventude. Política. Ditadura civil-militar.",
+    resumo:
+      "Este trabalho estuda as políticas dos corpos sexuados no Brasil durante a ditadura civil-militar, demonstrando sua centralidade na arena política e cultural, entre as décadas de 1960 e 1980. Os corpos sexuados emergem como força política, promovendo rupturas na articulação entre sexo, gênero e desejo. Na tentativa de conter as mudanças que envolvem os corpos sexuados, em sua interface com a juventude, a sexualidade e o gênero, alavanca-se uma série de empreendimentos que articulam o Estado e setores da sociedade civil. A sociedade civil demanda do Estado a censura de produtos culturais que publicitavam corpos que infringiam as fronteiras da sexualidade contida no interior do matrimônio e das normas de gênero em uma época de ampliação da cultura de consumo entre a juventude, do avanço da contracultura e da revolução sexual. Através dessa ação da sociedade civil, afirma-se uma identidade como os governos militares, na esperança da manutenção da moral e dos bons costumes. Paradoxalmente, a medicina intervém na manufatura dos corpos sexuados, ora reafirmando o naturalizado binarismo de gênero, ora subvertendo-o por meio da profusão de biotecnologias. O Estado ditatorial, por sua vez, identificando-se com o ideal de homem heterossexual, age para afastar corpos homossexuais e transexuais dos grandes centros urbanos e dos quadros da administração pública, articulando uma espraiada rede de vigilância com essa finalidade. Todos esses vieses analíticos convergem para um lugar: demonstrar a tentativa de controle dos corpos sexuados, que se constituíam como espaço privilegiado de construção política e subjetiva. A despeito dessas tentativas de controle, no processo de redemocratização do país, os corpos sexuados, além de ponto nevrálgico do debate público, estão na base de políticas de identidade que demandam do Estado uma redefinição, para reconhecer e assegurar direitos a corpos sexuados na esfera da política institucional. Para desenvolver este trabalho, o corpus documental foi constituído de uma variedade de fontes: jornais de ampla circulação, jornais alternativos, revistas, boletins, documentos dos órgãos de vigilância do Estado, leis, decretos, fichas de detenção, estudos criminalísticos, teses médicas, cartas, documentos episcopais, livros, fotografias, autobiografias, atas, panfletos e cartazes.",
+    link_de_acesso: "Sem Link",
+  },
+  {
+    id: 296,
+    autoria: "BRITO, Alexandre Magno Maciel Costa e",
+    titulo_trabalho:
+      "Práticas do espaço nas noites de Brasília: uma homotranscartografia do centro do Distrito Federal (1970-2000)",
+    grau_academico: "Doutorado",
+    universidade_sigla: "UnB",
+    universidade_nome: "Universidade de Brasília",
+    estado: "DF",
+    data_defesa: "2024-03-15",
+    cidade: "Brasília",
+    regiao: "CENTRO-OESTE",
+    orientacao: "Ana Flávia Magalhães Pinto",
+    palavras_chaves: "Travestis, Gays, Espaço, Territorialidades, Brasília",
+    resumo:
+      "A presente tese de doutorado em História Social buscou construir uma homotranscartografia, visando refletir e explicar como as práticas cotidianas de travestis e gays ressignificaram e incorporaram novos sentidos ao centro do Plano Piloto de Brasília, Distrito Federal, durante as décadas de 1970, 1980 e 1990. Para sua construção, realizou-se a análise de textos legais, de publicações do Correio Braziliense e a condução de entrevistas com três travestis, Ágatha Cristyan Danny Wonderful e Bethynha Surfistinha, e um homem gay conhecido por M@na Vida, que desempenharam papéis importantes nessa região da cidade. As reflexões presentes neste estudo buscaram questionar os sentidos e significados negativos que frequentemente afetavam essas pessoas, suas reivindicações territoriais, experiências e histórias, submetendoas à violência simbólica e à violação de seus direitos fundamentais. As experiências compartilhadas pelas pessoas entrevistadas, que se tornaram ainda mais intensas a partir dos diálogos com as histórias de Cassandra, Charla Le Clerry, Sara, Ernesto Alfredo, Morgana, Savana, Carla Facão, entre tantas outras pessoas, possibilitaram a compreensão da dinâmica construtiva do novo desenho e processo de ocupação e ressignificação do espaço em Brasília. O diálogo estabelecido com essas fontes foi enriquecido por meio da interlocução com diversos aportes teóricos, com destaque para as “práticas do espaço ou espaços praticados”, de Michel de Certeau; as “territorialidades itinerantes”, conforme definidas por Néstor Perlongher; além dos conceitos de “estigma e comportamento desviante”, formulados por Gilberto Velho, bem como diversos trabalhos publicados por membros das duas comunidades. Desta forma, a presente tese busca ser uma contribuição à consolidação e afirmação da História da População LGBTQIA+ no Brasil, bem como uma história do DF para além das baixas expectativas muitas vezes impostas à chamada história regional.",
+    link_de_acesso: "Sem Link",
+  },
+  {
+    id: 297,
+    autoria: "CANABARRO, Ronald",
+    titulo_trabalho:
+      "historiatransviada.com - dar a ver uma historiografia pública digital (1994-2022)",
+    grau_academico: "Doutorado",
+    universidade_sigla: "FGV/RJ",
+    universidade_nome: "Fundação Getúlio Vargas",
+    estado: "RJ",
+    data_defesa: "2024-05-20",
+    cidade: "Rio de Janeiro",
+    regiao: "SUDESTE",
+    orientacao: "Silvia Moneratt Barbosa",
+    palavras_chaves:
+      "Historiografia universitária; História transviada; História LGBTI; Dissidências sexuais; Desobediências de gênero; Pós-Graduação em História no Brasil; Historiografia pública e digital",
+    resumo:
+      "Esta tese se propõe a dar a ver e analisar, por meio de caminhos transviados, uma parte da história da historiografia universitária brasileira, especificamente sobre as dissidências sexuais e desobediências de gênero. O estudo inicia com o mapeamento de um corpus de 240 teses e dissertações defendidas em programas de pós-graduação em História no Brasil, entre 1994 e 2022. Todavia, não fica restrito à análise dos textos; há um conjunto de artefatos digitais construídos para dar conta da proposta de uma historiografia pública digital, entre eles está um sítio de internet, um perfil no Instagram e um canal no YouTube. Nesses locais são compartilhados informações, dados e entrevistas. A pesquisa se estrutura em duas partes. Na primeira parte, descrevo os processos de produção, escolhas, dificuldades e ruídos do digital, bem como os atravessamentos subjetivos presentes nesse processo, narrando a construção de artefatos digitais, dos scripts construídos e programas escolhidos, além das mídias digitais – Instagram e YouTube – utilizados na divulgação historiográfica. Esse processo é construído através de uma descrição densa tendo como método uma etnografia dos dados. Já a segunda parte elabora um passeio por uma paisagem historiográfica construída, com o objetivo de produzir um exemplo sobre o uso de metodologias digitais para a construção de narrativas de história da historiografia. Utilizando uma bricolagem de metodologias, a pesquisa se vale da mineração, visualização de dados textuais e análise de redes como processo heurístico de (re)produção de fontes, da história oral, da leitura distante e da história pública digital. A partir daí, é realizada uma curadoria de conhecimento através da proposta de uma historiografia pública digital. Com base nos dados, a pesquisa realiza uma análise de ordem quanti-qualitativa sobre as instituições, temas, períodos abordados, perfis dos autores, fontes utilizadas, influências teóricas, orientações e bancas de avaliação. Os resultados demonstram que a historiografia sobre dissidências sexuais e desobediências de gênero na pós-graduação em História no Brasil é diversa, produzida a partir de perspectivas, fontes e temas que ainda se concentram fortemente em estudos sobre a homossexualidade masculina, os movimentos sociais LGBTI+ e suas nuances, mantendo fortes características de produções da história do tempo presente, em especial do final do século XX e início do XXI. Com crescente influência das teorias queer, da interseccionalidade, principalmente com raça e, já indicando alguns estudos sobre decolonialidade. Destaca-se também que é uma historiografia que ainda invisibiliza alguns corpos e experiências históricas, em especial as fora da monossexualidade e da cisgeneridade.",
+    link_de_acesso: "Sem Link",
+  },
+  {
+    id: 298,
+    autoria: "COELHO, Silvio Romero Tavares Neiva",
+    titulo_trabalho:
+      "Cortesãos e Ascéticos depravados : discursos sobre os eunucos em Eusébio de Cesareia e Procópio de Cesareia sob uma perspectiva Queer.",
+    grau_academico: "Mestrado",
+    universidade_sigla: "UFPE",
+    universidade_nome: "Universidade Federal de Pernambuco",
+    estado: "PE",
+    data_defesa: "2025-02-17",
+    cidade: "Recife",
+    regiao: "NORDESTE",
+    orientacao: "Bruno Uchoa Borgongino",
+    palavras_chaves:
+      "Eunucos; História Eclesiástica, História Secreta, Bizâncio, Teoria Queer",
+    resumo:
+      "Os eunucos eram proeminentes no universo bizantino tardo-antigo, circulando desde os espaços de corte aos ambientes eclesiásticos. Sua presença é diversificada, passando pelos espaços da aristocracia bizantina, pelas heranças culturais tardo romanas e até os espaços eclesiásticos dos primeiros cristianismos. Nesses contextos, os estereótipos atribuídos a esses sujeitos eram de moralmente depravados, participantes de maquinações e traições da aristocracia, deformados fisicamente e contrários à natureza. Eram símbolos de uma outridade inferiorizada em relação aos papeis hegemônicos de gênero. Nesse sentido, as perspectivas de gênero oriundas da Teoria Queer se tornam bem-vindas a investigar esses sujeitos que foram colocados, dentro do contexto bizantino tardo-antigo, em uma posição discursiva de não-normatividade. Neste trabalho, serão analisadas duas narrativas historiográficas produzidas no espaço do Império Bizantino durante a Antiguidade Tardia: Historia Ecclesiae de Eusébio de Cesareia (C. 326 E.C.) e Anedocta de Procópio de Cesareia (c. 550 E.C.) . O objetivo é investigar como esses estereótipos são construídos e em que medida eles indicam uma condição de queeriedade.",
+    link_de_acesso: "Sem Link",
+  },
+  {
+    id: 299,
+    autoria: "COSTA, Hiandra Munique de Souza",
+    titulo_trabalho:
+      "“Ipsarum tribadum tribas”: as representações do homoerotismo feminino na antiguidade romana (I AEC - II EC)",
+    grau_academico: "Mestrado",
+    universidade_sigla: "UFBA",
+    universidade_nome: "Universidade Federal da Bahia",
+    estado: "BA",
+    data_defesa: "2025-02-14",
+    cidade: "Salvador",
+    regiao: "NORDESTE",
+    orientacao: "Marina Regis Cavicchioli",
+    palavras_chaves:
+      "Homoerotismo feminino Roma Antiga História das emoções Teoria Queer",
+    resumo:
+      "Esta dissertação investiga as relações eróticas e afetivas entre mulheres na Roma Antiga, um tema historicamente negligenciado nos estudos acadêmicos. Em um contexto em que a sexualidade e o gênero eram comumente tratados por abordagens biologizantes ou moralizantes, o trabalho busca desconstruir os modelos contemporâneos de sexualidade, aplicando uma análise crítica sobre as representações da sexualidade feminina antiga. Ao integrar teorias de gênero e sexualidade, especialmente através da teoria queer, e ao considerar fontes literárias e materiais, a pesquisa propõe uma abordagem mais complexa e contextualizada das relações homoeróticas femininas, que ultrapassa as interpretações tradicionais centradas no modelo penetrador/penetrado. A dissertação explora como o erotismo feminino aparece nas fontes antigas de forma heterogênea, com representações tanto de violência quanto de interações afetivas sutis. Através da análise de fontes literárias, como as obras de autores romanos, e da cultura material, como artefatos eróticos e esculturas, o estudo revisita a importância dessas relações e propõe novas formas de interpretação, questionando os silenciamentos históricos e os modelos normativos impostos pelas análises tradicionais. Com base em categorias de homoerotismo, gênero e performance, a pesquisa também reinterpreta o conceito de \"tribas\" e outras representações de mulheres com posturas homoeróticas, propondo que a sexualidade feminina na Roma Antiga não se limitava aos padrões estabelecidos pela moral romana e pela legislação de Augusto. Ao apresentar uma leitura crítica das fontes literárias e materiais, a dissertação não só amplia o entendimento sobre a sexualidade feminina na Roma Antiga, mas também contribui para uma abordagem mais inclusiva e plural da história das sexualidades, evidenciando as complexidades das relações eróticas entre mulheres e os desafios para a historiografia tradicional.",
+    link_de_acesso: "Sem Link",
+  },
+  {
+    id: 300,
+    autoria: "CRISPIM, Lívia de Sousa",
+    titulo_trabalho:
+      "Representações da homossexualidade nas charges do Lampião da Esquina e do O Pasquim durante a Ditadura Civil-Militar (1970-1980).",
+    grau_academico: "Mestrado",
+    universidade_sigla: "UFCG",
+    universidade_nome: "Universidade Federal de Campina Grande",
+    estado: "PB",
+    data_defesa: "2025-04-04",
+    cidade: "Campina Grande",
+    regiao: "NORDESTE",
+    orientacao: "Michelly Pereira Cordão",
+    palavras_chaves:
+      "Charges; Lampião da Esquina; O Pasquim; Homossexualidade; Representações.",
+    resumo:
+      "O presente estudo realiza uma análise crítica das charges publicadas nos jornais alternativos Lampião da Esquina (1978-1981) e O Pasquim (1969-1991), com foco nas representações homossexuais e nas contribuições veiculadas por eles durante a ditadura civil-militar. As charges criadas e divulgadas são evidências de visões de mundo enraizadas em ambos os jornais: de um lado, temos um jornal que valoriza o movimento gay e, do outro, um jornal em que prevalece o preconceito contra os homossexuais. Os editores dos dois jornais utilizam seus artigos para produzir conteúdos que enaltecem suas concepções e lutas, ao mesmo tempo em que anulam outros movimentos. Esta pesquisa considera o período da ditadura civil-militar (1964-1985) e as estratégias de repressão e perseguição a esses jornais alternativos, analisando as charges e matérias para entender o contexto e explicá-lo. O Lampião deu voz à uma minoria de uma forma que não tinha ocorrido anteriormente, sendo um marco histórico, já que o movimento homossexual estava sendo construído naquele momento a partir de um olhar literário, histórico e cinematográfico. O Pasquim marcou uma época e se tornou um fenômeno editorial, superando as expectativas de vendas consecutivas até atingir uma estabilidade de 225 mil exemplares a partir da 32ª edição, em janeiro de 1979, apenas sete meses após o seu lançamento. Nesse sentido, o estudo buscou compreender as propostas editoriais desses jornais alternativos e o uso das charges para representar os homossexuais. Questionou-se, assim, que tipo de conteúdo estava sendo produzido pelos jornais e a criação de estereótipos em relação aos homens gays. Para analisar os discursos do jornal, foi necessário compreender o contexto da época e a definição dada aos jornais alternativos, entendendo que estes produziam e veiculavam charges com personagens homossexuais com objetivos diferentes. Daí o nosso exercício de investigar as charges e seu conteúdo satírico, levando em conta que seus produtores eram homens, em sua maior parte, brancos e de classe média.",
+    link_de_acesso: "Sem Link",
+  },
+  {
+    id: 301,
+    autoria: "DE BRITO NETO, Pedro Antonio",
+    titulo_trabalho:
+      "O Caso de Klaus Keller: Homossexualidade, narrativas populares e morte pela imprensa paraense (Belém-Pará, 1983-1990).",
+    grau_academico: "Mestrado",
+    universidade_sigla: "UFPA",
+    universidade_nome: "Universidade Federal do Pará",
+    estado: "PA",
+    data_defesa: "2024-04-30",
+    cidade: "Belém",
+    regiao: "NORTE",
+    orientacao: "Cristina Donza Cancela",
+    palavras_chaves:
+      "homossexualidade; Imprensa; sexualidade; morte; sensacionalismo;narrativas.",
+    resumo:
+      "Em 1983, na cidade de Belém–PA, a morte de um homossexual conhecido pelonomedeKlaus Keller tomaria as páginas de jornal da imprensa paraense, uma morte queseriarevisitada por toda a década de 80. Esta narrativa seria exposta nas páginas dos jornaisdurante o período da “segunda onda” do movimento homossexual brasileiro e no contextodoprocesso de redemocratização do Estado Brasileiro, após a Ditadura Civil-Militar (1964–1985). Disto, ficou observado uma imprensa mais crítica e com julgamentos que condenavama ação da polícia diante do caso, como também o juízo explícito sobre a sexualidade davítima.No entanto, em contrapartida, havia uma cobrança e para o caso ser solucionado, a considerarque Klaus era um homossexual de sexualidade explícita e conhecido emBelém. AProvínciado Pará, O Liberal, e o Diário do Pará foram os principais veículos de imprensa doParáqueredigiram sua história. Para entender essa veiculação, recorri aos conceitos de imprensapopular e/ou sensacionalista, seja para compreender as formas como disseminavamas notíciascomo o modo que as vendiam. Além disso, notou-se que nessa história poderia haver umdebate sobre bio política e necropolítica, a considerar controle estatal e dos micros poderessobre as identidades sexuais e raças presentes nas narrativas. Dito isso, este trabalhodissertativo, partiu do presente viajando ao passado, e nele encontrou semelhantes fins. Ouseja, as mortes dos homossexuais do presente se revelaram semelhantes às mortes ocorridasno passado. Nesse trabalho com as fontes da imprensa, foi constatado que o discursopoucosemodificou, e os homicídios, igualmente.",
+    link_de_acesso: "Sem Link",
+  },
+  {
+    id: 302,
+    autoria: "FERRAZ, Maria Cruz",
+    titulo_trabalho:
+      "Lesbianidades e Debates Públicos na História: Ações coletivas no legislativo federal brasileiro (1999-2011)",
+    grau_academico: "Doutorado",
+    universidade_sigla: "UFF",
+    universidade_nome: "Universidade Federal Fluminense",
+    estado: "RJ",
+    data_defesa: "2025-01-01",
+    cidade: "Niterói",
+    regiao: "SUDESTE",
+    orientacao: "Juniele Rabêlo de Almeida",
+    palavras_chaves:
+      "lesbianidades; movimentos de lésbicas brasileiras; memória; legislativo federal; história pública.",
+    resumo:
+      "A partir do final dos anos 1990, os movimentos de lésbicas no Brasil intensificaram sua presença no debate público sobre desigualdades sociais, ocupando as plenárias e as mesas de discussão das instâncias públicas do legislativo federal. Esta tese analisa a história das articulações de ativistas lésbicas na Câmara dos Deputados no período de 1999 a 2011. A partir da análise dos registros de gravações das reuniões da Câmara (arquivos sonoros e notas taquigráficas), das narrativas de história oral e dos periódicos produzidos pelos movimentos sociais, problematizamos as relações de tensão e de diálogo entre os movimentos de lésbicas, deputados(as) e membros do governo na busca das ações ativistas por direitos e políticas públicas. Para tanto, buscamos discutir as questões que relacionam gênero, raça, classe e sexualidades no Brasil a partir dos debates realizados por essas lideranças. Partindo, sobretudo, de narrativas orais, a análise documental reflete, ainda, sobre a relevância das oralidades para o trabalho de memória dessas sujeitas sociais. Ao analisar algumas das principais pautas que envolvem políticas públicas e direitos para lésbicas - e para a população LGBTQIAPN+ -, este estudo se insere dentro do campo da história pública.",
+    link_de_acesso: "Sem Link",
+  },
+  {
+    id: 303,
+    autoria: "FERREIRA, Fabiane Christina Rocha",
+    titulo_trabalho:
+      "“De Gravata e Unha Vermelha”: O filme como documento e recurso didático em debates sobre identidades de gênero.",
+    grau_academico: "Mestrado",
+    universidade_sigla: "UFMT",
+    universidade_nome: "Universidade Federal do Mato Grosso",
+    estado: "MT",
+    data_defesa: "2024-12-05",
+    cidade: "Cuiabá",
+    regiao: "CENTRO-OESTE",
+    orientacao: "Flávio Vilas-Bôas Trovão",
+    palavras_chaves:
+      "cinema; ensino da história; sexualidade e identidade de gênero.",
+    resumo:
+      "O filme “De Gravata e Unha Vermelha” é um documentário produzido no ano de 2014 e dirigido por Miriam Chnaiderman. O enredo do filme se dá pelos depoimentos realizados por personalidades e pessoas comuns, a respeito de sexualidade e identidade de gênero, como também o preconceito e os vários tipos de violência sofridos por esses personagens. Nesse trabalho, é proposto a análise fílmica da obra citada junto aos estudos do ensino de História. E por meio dessa análise, apoiada na narrativa e imagens em movimentos, será possível perceber a representação da história que estava acontecendo no Brasil, naquele ano. Essa pesquisa, associada ao uso do cinema em sala de aula, também promove reflexão sobre o papel da Escola aos assuntos que envolvem (a invisibilidade de) sexualidade e identidade de gênero, no intuito de favorecer o ensino de História desprovido de preconceitos. No primeiro capítulo, será apresentado a História do cinema e o uso dessa ferramenta em sala de aula. No segundo capítulo, será exibido a pesquisa sobre as relações entre a comunidades LGBTQIAPN+, a escola e o currículo escolar. Já no terceiro capítulo, será exposto a análise fílmica junto aos estudos sobre sexualidade e identidade de gênero e o produto dessa pesquisa.",
+    link_de_acesso: "Sem Link",
+  },
+  {
+    id: 304,
+    autoria: "FLORES, Isadora Luiza Francisca Alves",
+    titulo_trabalho:
+      "Desnudando as carnes: representações dos corpos e das masculinidades nas páginas d’ O Rio Nu (1898-1916)",
+    grau_academico: "Doutorado",
+    universidade_sigla: "UNIOESTE",
+    universidade_nome: "Universidade Estadual do Oeste do Paraná",
+    estado: "PR",
+    data_defesa: "2025-03-28",
+    cidade: "Marechal Cândido Rondon",
+    regiao: "SUL",
+    orientacao: "Yonissa Marmitt Wadi",
+    palavras_chaves:
+      "Representação Masculinidades Pornografia Primeira República Brasileira O Rio Nu",
+    resumo:
+      "A presente tese problematiza representações veiculadas pelo periódico humorístico ilustrado carioca O Rio Nu. Diante desse artefato tão obsceno quanto moderno, o principal objetivo desta tese é compreender as formas pelas quais diferentes masculinidades foram qualificadas nas páginas de O Rio Nu, bem como as articulações dessas representações com a complexa realidade social do Rio de Janeiro no início do século XX. Circulando por quase duas décadas, de 1898 a 1916, esse humorístico — que, na maior parte de sua trajetória, foi bissemanário — consagrou-se como o mais longevo e bem-sucedido expoente da chamada “Imprensa de Gênero Alegre ou Livre” no Rio de Janeiro. Tratava-se de um nicho editorial caracterizado pela centralidade da temática sexual e pela cobertura das então chamadas “diversões alegres” (determinadas peças teatrais, livros proibidos, prostíbulos, cabarés etc.). Embora não recorresse a descrições explícitas de órgãos genitais, por meio de um humor sexual e de uma linguagem repleta de duplos sentidos, o periódico tratava dos corpos cariocas, suas sensações e prazeres, ambicionando não apenas divertir e entreter, mas também provocar apelo sexual nos corpos de seus leitores. Entre os historiadores culturais que incorporaram o conceito de representação, tomamos como referencial basilar a produção do pesquisador dos impressos Roger Chartier. Entende-se, portanto, a representação como um gesto criador que opera classificações, divisões e delimitações que organizam a apreensão do mundo social, ao mesmo tempo em que o constitui e o molda (Chartier, 1990). No que diz respeito às masculinidades, recorre-se à produção da cientista social Raewyn Connell. Em seus trabalhos, Connell (1995; 2009; 2013; 2016) conceitua as masculinidades como configurações de práticas realizadas na ação social. Portanto, não se pode falar em masculinidade de forma singular — como uma entidade fixa encarnada nos corpos ou nas personalidades de indivíduos nascidos com falo. Em suma, este trabalho propõe um estudo historiográfico de gênero, evidenciando a concorrência de diferentes padrões de masculinidade na Capital Federal no alvorecer da modernidade — período permeado por transformações na experiência urbana carioca e pelo acirramento, nas esferas oficiais de poder, de debates sobre o futuro nacional.",
+    link_de_acesso: "Sem Link",
+  },
+  {
+    id: 305,
+    autoria: "FONSECA, George Daniel Rodrigues",
+    titulo_trabalho:
+      "Além dos muros e checkpoints: o pinkwashing israelense e a resistência Queer Palestina",
+    grau_academico: "Mestrado",
+    universidade_sigla: "UNIMONTES",
+    universidade_nome: "Universidade Estadual de Montes Claros",
+    estado: "MG",
+    data_defesa: "2025-01-01",
+    cidade: "Montes Claros",
+    regiao: "SUDESTE",
+    orientacao: "Cesar Henrique de Queiroz Porto",
+    palavras_chaves:
+      "Pinkwashing; conflito israelo-palestino; identidade; colonialismo; relações de poder.",
+    resumo:
+      "Objetivamos, com este trabalho, analisar a instrumentalização de narrativas de gênero e defesa de minorias sexuais pelo Estado de Israel como parte da estratégia de pinkwashing, que promove uma imagem progressista e inclusiva para a comunidade LGBT+ enquanto oculta e legitima políticas repressivas contra os palestinos. Fundamentamo-nos no conceito de pinkwashing de Jasbir Puar (2020), articulado com os conceitos de orientalismo (Edward Said), identidade (Kathryn Woodward) e interseccionalidade (Jasbir Puar). A pesquisa utiliza análise do discurso, com base em Patrick Charaudeau e Dominique Maingueneau, para examinar propagandas pró-Israel divulgadas por organizações como BlueStar, investigando como essas narrativas sustentam o projeto colonial israelense. Como contraponto, exploramos a resistência queer palestina através dos discursos da organização AlQaws for Sexual & Gender Diversity in Palestinian Society, que desafia tanto a ocupação israelense quanto normas locais, evidenciando como o uso das narrativas LGBT+ por Israel serve a um projeto colonial maior.",
+    link_de_acesso: "Sem Link",
+  },
+  {
+    id: 306,
+    autoria: "GOMES, Izabele de Paula",
+    titulo_trabalho:
+      "Não se nasce ativista, torna-se: trajetória e militância política de Toni Reis",
+    grau_academico: "Mestrado",
+    universidade_sigla: "UNESPAR",
+    universidade_nome: "Universidade Estadual do Paraná",
+    estado: "PR",
+    data_defesa: "2025-06-09",
+    cidade: "Campo Mourão",
+    regiao: "SUL",
+    orientacao: "Frank Antonio Mezzomo",
+    palavras_chaves:
+      "Toni Reis, trajetória, biografia, Grupo Dignidade, LGBTQIA+.",
+    resumo:
+      "A abordagem biográfica parte da complexidade das histórias particulares, sendo uma perspectiva importante na ampliação de públicos e do saber histórico para além do espaço acadêmico. O presente estudo tem como objetivo explorar a trajetória de Antônio Luiz Martins Harrad Reis, Toni Reis, gay, professor, ativista e um dos fundadores do Grupo Dignidade, instituição voltada à promoção da cidadania e dos direitos da população LGBTQIA+ em Curitiba, Paraná. Buscamos compreender as vivências do biografado, atentando para as subjetividades e sentidos de sua trajetória pessoal e sua atuação pública. Como parte do corpus empírico, recorremos a jornais de época, realizamos duas entrevistas, uma com nosso personagem e a outra com David Harrad, seu esposo, além de livros autobiográficos, fleyrs e panfletos de campanha eleitoral, documentos institucionais e materiais audiovisuais localizados no Grupo Dignidade. Organizamos a pesquisa a partir de três artigos, assim estruturada: a) análise bibliográfica, cujo objetivo consistiu em entender o que se tem produzido sobre Toni Reis e o Grupo Dignidade; b) a constituição identitária e atuação de Toni Reis no espaço público, em um período marcado pela efervescência da redemocratização e explosão da epidemia do HIV/AIDS, entre as décadas de 1980 e nos anos 1990; e c) a participação do nosso biografado na campanha eleitoral para o legislativo municipal de Curitiba, Paraná, em 1996. Observamos que a identidade não é uma construção estática e linear, mas um processo dinâmico que dialoga constantemente com o campo de possibilidades. Toni Reis amalgama, em sua vida, concepções oriundas do seio familiar, das experiências vivenciadas e das alianças constituídas na militância política. Entendemos, nesse movimento, que as identidades são fragmentadas, característica marcante das sociedades complexas na contemporaneidade.",
+    link_de_acesso: "Sem Link",
+  },
+  {
+    id: 307,
+    autoria: "JATOBÁ, Ícaro Silva",
+    titulo_trabalho:
+      "Da literatura homossexual à literatura LGBT: projetos editoriais na abertura política e alguns de seus antecedentes (1985-2009)",
+    grau_academico: "Doutorado",
+    universidade_sigla: "FGV/RJ",
+    universidade_nome: "Fundação Getúlio Vargas",
+    estado: "RJ",
+    data_defesa: "2025-04-29",
+    cidade: "Rio de Janeiro",
+    regiao: "SUDESTE",
+    orientacao: "Não disponível",
+    palavras_chaves:
+      "Literatura LGBT; Literatura gay; Editoras LGBT; Homossexualidades; Mercado editorial",
+    resumo:
+      "Considerando a escassez de dados historiográficos sobre o mercado editorial brasileiro e da história do Movimento LGBT, o presente trabalho tem como objetivo analisar a edição de livros LGBT no Brasil entre 1985 e 2009, período marcado pela redemocratização e por transformações sociopolíticas significativas para a comunidade. A pesquisa também apresenta o resgate e a análise de iniciativas editoriais anteriores a esse recorte, buscando compreender a genealogia dessas práticas culturais. Para tanto, por meio de uma triangulação metodológica: pesquisas hemerográficas, entrevistas de história oral e análises documentais, foi realizada uma reconstrução historiográfica e sociológica que apresenta os desafios de ordem política, social e econômica para a entrada e desenvolvimento da literatura homossexual/LGBT no país, destacando iniciativas pioneiras que, até então, não haviam sido analisadas em profundidade. Ao lançar luz sobre essas experiências, identificamos que houve esforços de agentes editoriais na criação de editoras, selos, e/ou coleções dedicadas especificamente a essa temática, ampliando o conceito de edição política e viabilizando uma esfera pública de ativismo por meio da literatura. Ao todo, mapeamos quatro editoras exclusivas; três coleções e quatro selos em editoras de variados tamanhos e atuações.",
+    link_de_acesso: "Sem Link",
+  },
+  {
+    id: 308,
+    autoria: "JUNIOR, Adomiran Moreira de Araújo",
+    titulo_trabalho:
+      "Entre o Prazer e o Pecado: Inquisicão, sodomia e corpo a partir do caso de Frei Lucas de Sousa no Grão-Pará (1652 - 1663)",
+    grau_academico: "Mestrado",
+    universidade_sigla: "UFPA",
+    universidade_nome: "Universidade Federal do Pará",
+    estado: "PA",
+    data_defesa: "2024-08-29",
+    cidade: "Belém",
+    regiao: "NORTE",
+    orientacao: "Não disponível",
+    palavras_chaves: "sodomia; corpo; Grão-Pará; Inquisição.",
+    resumo:
+      "A presente dissertação tem por objetivo analisar os processos provenientes dos atos nefandos performados por Frei Lucas de Sousa, na segunda metade do século XVII, na cidade de Belém do Grão-Pará, no então Estado do Maranhão. As investigações buscam problematizar o corpo a partir de uma perspectiva sexual e histórica, relacionando a compreensão da medicina e da religião sobre a sexualidade do corpo humano, em específico ao corpo que comete o “pecado” da sodomia, no caso desta pesquisa, a sodomia é a pratica sexual entre pessoas do sexo masculino, que no léxico inquisitorial, é chamada de “sodomia perfeita”. Os processos de Frei Lucas e seus cúmplices, também possibilitam relacionar as concepções do próprio Frade mercedário sobre seu corpo em comparação ao corpo feminino. As fontes principais são os processos inquisitoriais, mas para além do Tribunal do Santo Ofício, utilizamos fontes como a bíblia, dicionário do Padre Rafael Bluteau, crônicas e tratados.",
+    link_de_acesso: "Sem Link",
+  },
+  {
+    id: 309,
+    autoria: "LEITE, José Rivaldo Machado",
+    titulo_trabalho:
+      "Diversidade Sexual e de gênero na Escola Municipal de Ensino Fundamental Salvino João Pereira, Juripiranga-PB, por uma escola sem preconceito (2015-2023)",
+    grau_academico: "Mestrado",
+    universidade_sigla: "UFPB",
+    universidade_nome: "Universidade Federal da Paraíba",
+    estado: "PB",
+    data_defesa: "2024-07-10",
+    cidade: "João Pessoa",
+    regiao: "NORDESTE",
+    orientacao: "Claúdia Cristina do Lago Borges",
+    palavras_chaves: "Diversidade. Gênero. Preconceito. Sexualidade.",
+    resumo:
+      "A respectiva pesquisa tem o escopo de analisar práticas pedagógicas adotadas pela Escola Municipal de Ensino Fundamental Salvino João Pereira, localizada em Juripiranga, cidade interiorana do Estado da Paraíba, alusivas ao combate do preconceito contra questão de gênero e sexualidade. Estes problemas serão abordados a partir dos estudos de Michel Foucault, Stuart Hall e Zygmunt Bauman, por aumentar o foco para além dos eventos parecidos consolidados, poder contar histórias sob outras perspectivas, histórias que há muito são narradas, mas acabam silenciadas pelas histórias únicas, universais e irreversíveis. Priorizar procedimentos pedagógicos educacionais voltados contra práticas preconceituosas veiculada naquela instituição de ensino. Motivo dessa preocupação, verificamos existir entre os profissionais da respectiva escola o silêncio tácito e/ou atitudes preconceituosas naquele ambiente, sem levar em consideração os danos causados ao aprendizado e a vida de crianças, jovens e adolescentes. O método eleito para tanto foi o qualitativo etnográfico sob a abordagem da observação, por caracterizar-se com descrições detalhadas de ações, eventos, pessoas, interações e comportamentos observáveis no ambiente escolar. Também, por incorporar o que os participantes dizem, suas experiências, atitudes, crenças, pensamentos e reflexões, tal como são vividas e expressadas por eles, suscitando, portanto, uma série de questões éticas decorrentes da interação do pesquisador com os sujeitos pesquisados. Para tanto, daremos prioridade a diversificadas fontes com destaque para análise de documentos oficiais, a Constituição Federal Brasileira de 1988, Lei de Diretrizes e Base da Educação (LDB), Parâmetros Curriculares Nacionais (PCNs), Base Nacional Comum Curricular (BNCC), Projeto Político Pedagógico (PPP), Regimento Interno da Escola – (RIE) e o Estatuto da Criança e do Adolescente (ECA), quando observaremos se existem lacunas entre o que está prescrito e o que ocorre de fato naquele ambiente de convivência e aprendizagem múltiplas.",
+    link_de_acesso: "Sem Link",
+  },
+  {
+    id: 310,
+    autoria: "LIMA, Victoria Lacerda de",
+    titulo_trabalho:
+      "Idealização, Escárnio e Experiência: Homoerotismo feminino na Roma antiga (I a.C. – I d.C.), entre os versos de Ovídio e Marcial, e as paredes de Pompeia.",
+    grau_academico: "Mestrado",
+    universidade_sigla: "UNIFESP",
+    universidade_nome: "Universidade Federal de São Paulo",
+    estado: "SP",
+    data_defesa: "2025-08-05",
+    cidade: "Guarulhos",
+    regiao: "SUDESTE",
+    orientacao: "Glaydson José da Silva",
+    palavras_chaves:
+      "Homoerotismo feminino; Roma antiga; Ovídio; Pompeia; Marcial.",
+    resumo:
+      "Esta pesquisa se insere no campo dos estudos sobre sexualidade e gênero na Roma antiga, com o objetivo de analisar como o homoerotismo feminino foi codificado e experienciado nesse contexto. A partir da década de 1970, essa temática passou a ganhar espaço com o avanço dos estudos de gênero e das críticas feministas, que reivindicaram a inclusão das mulheres como sujeitos históricos e problematizaram a construção dos papéis de gênero ao longo do tempo. Partindo dessa perspectiva, a pesquisa propõe examinar como as relações entre mulheres foram inscritas em diferentes registros discursivos e materiais. Entre as fontes analisadas, destacam-se: a epístola de Safo a Faon, nas Heroínas XV, e os contos de Calisto e o de Ífis e Iante, nos livros II e IX das Metamorfoses, de Ovídio; inscrições e pinturas de Pompeia, como o grafite de correspondência amorosa (CIL IV, 5296) e duas cenas eróticas localizadas nas Termas Suburbanas; bem como os Epigramas (I, 90; IV, 45; VII, 67 e 70), de Marcial. Assim, a análise busca compreender o homoerotismo feminino na Roma antiga como uma experiência plural, marcada por múltiplas codificações e estratégias de visibilidade, como a idealização, a experiência e a ridicularização. Para isso, adota-se uma abordagem comparativa, observando tanto a ressonância quanto a oposição de subtemas como adultério, rejeição, protagonismo e autonomia entre as diferentes fontes. Além disso, propõe-se desconstruir a ideia de masculinização das personagens femininas que exercem papéis muitas vezes considerados “ativos”, sob uma lógica falocêntrica de comportamento sexual. Com isso, pretende-se investigar como diferentes fontes atenuam ou intensificam sentimentos e representações de culpa, ternura, escárnio, castigo e redenção, explorando as estratégias narrativas e visuais utilizadas para expressar as relações entre mulheres e sua inserção, ou marginalização, na sociedade romana.",
+    link_de_acesso: "Sem Link",
+  },
+  {
+    id: 311,
+    autoria: "MARQUES, Elionay Rodrigues",
+    titulo_trabalho: "Gênero e fake news: uma abordagem no ensino de história",
+    grau_academico: "Mestrado",
+    universidade_sigla: "UFSC",
+    universidade_nome: "Universidade Federal de Santa Catarina",
+    estado: "SC",
+    data_defesa: "2024-03-26",
+    cidade: "Florianópolis",
+    regiao: "SUL",
+    orientacao: "Janine Gomes da Silva",
+    palavras_chaves:
+      "fake news, gênero, ideologia de gênero, ensino de história.",
+    resumo:
+      "Esta dissertação discute o contexto da pós-verdade e a ascensão das fake news no Brasil principalmente durante as eleições presidenciais de 2018 e 2022, aliadas ao conservadorismo. As fake news pesquisadas concentram-se sobre o tema gênero, mais precisamente todas aquelas que envolvem a chamada “ideologia de gênero”, amplamente disseminadas nas redes sociais e articuladas pelo site Escola Sem Partido. O site em questão é analisado em relação ao teor sensacionalista de seus textos e o pânico moral que despertou na sociedade ao disseminar a ideia de que estudantes são doutrinados nas escolas por professores e professoras. As fake news verificadas pelas agências de checagem Aos Fatos e Agência Lupa sobre questões de gênero também foram utilizadas para demonstrar o fenômeno. A dissertação possui uma análise sobre a importância do debate sobre as questões de gênero em sala de aula, em busca de uma educação crítica que desenvolva a consciência histórica dos estudantes. Esta discussão leva em conta como o trabalho docente vem sendo atacado pelas informações fraudulentas que circulam sobre ideologia de gênero. A dimensão propositiva do trabalho tem o objetivo de auxiliar professoras e professores da educação básica do 9º ano do Ensino Fundamental a trabalhar com as questões de gênero em sala de aula, desconstruindo fake news sobre o assunto. Esta dimensão apresentase no formato de sequência didática, a partir de reflexões de notícias verídicas e falsas sobre as questões de gênero no Brasil e no mundo.",
+    link_de_acesso: "Sem Link",
+  },
+  {
+    id: 312,
+    autoria: "MEDEIROS, Raquel Formiga de",
+    titulo_trabalho:
+      "Direito ao nome das pessoas transgêneros no Brasil : significado e educação para a cidadania",
+    grau_academico: "Mestrado",
+    universidade_sigla: "UCS",
+    universidade_nome: "Universidade de Caxias do Sul",
+    estado: "RS",
+    data_defesa: "2024-01-24",
+    cidade: "Caxias do Sul",
+    regiao: "SUL",
+    orientacao: "Eliana Gasparini Xerri",
+    palavras_chaves:
+      "Nomes pessoais - Legislação, Pessoas transgênero - Identidade, Identidade de gênero,",
+    resumo:
+      "A presente dissertação, desenvolvida na área de História, borda a relevância do direito à alteração de nome e gênero para a população trans no Brasil, estabelecendo a conexão desse direito com a dignidade, cidadania e o reconhecimento de identidades marginalizadas ao longo da história. Com uma metodologia embasada na interdisciplinaridade, que dialoga entre História e Direito, a pesquisa é qualitativa, incluindo revisão bibliográfica e aplicação de questionários. Fundamentada na perspectiva histórica, discute a trajetória de exclusão dessas pessoas e os avanços jurídicos, como a decisão na ADI n. 4275 (Ação Direta de Inconstitucionalidade) no Supremo Tribunal Federal, em 2018, que possibilitou a alteração de nome diretamente em cartório, sem necessidade de cirurgia ou decisão judicial. O objetivo é investigar como essa mudança no registro civil impacta a inclusão social, dignidade e o cotidiano das pessoas trans no Brasil. A metodologia foi organizada em três etapas: uma revisão bibliográfica sobre o tema; a aplicação de questionários online, via Google Forms, voltados exclusivamente para pessoas trans que realizaram a alteração de nome no Estado da Bahia, entre 2018 e 2024; e a elaboração de uma cartilha educativa. O questionário, respondido por oito participantes, abordou aspectos como o impacto da alteração do nome na autoestima, inserção social e os desafios enfrentados. Os resultados destacaram que a alteração do nome é percebida como um marco de liberdade e dignidade pessoal, mas não é considerada suficiente para eliminar as exclusões estruturais, como a discriminação no mercado de trabalho e em instituições de saúde e educação. Como resposta a esses desafios, a pesquisa produziu uma cartilha de sensibilização e educação, com design acessível e linguagem simples, destinada à promoção da educação para a cidadania e à conscientização sobre o direito ao nome. O material explora os procedimentos normativos para alteração de nome e os impactos dessa mudança na vida das pessoas trans, visando à distribuição em espaços públicos, como cartórios e escolas.",
+    link_de_acesso: "Sem Link",
+  },
+  {
+    id: 313,
+    autoria: "MELO, Kelyel Fortes de Resende",
+    titulo_trabalho:
+      "Vigiar, Punir e Gozar: masculinidades, pederastia e Ditadura Civil-Militar (1960 - 1970)",
+    grau_academico: "Mestrado",
+    universidade_sigla: "UFPI",
+    universidade_nome: "Universidade Federal do Piauí",
+    estado: "PI",
+    data_defesa: "2025-06-05",
+    cidade: "Teresina",
+    regiao: "NORDESTE",
+    orientacao: "Não disponível",
+    palavras_chaves: "Masculinidades. Sexualidade. Relações de Poder.",
+    resumo:
+      "As décadas de 1960 e 1970 protagonizaram um intenso embate entre as representações de masculinidades viris em setores da sociedade civil e a intervenção do Estado de Exceção na ordem sexual, com a elaboração de mecanismos legais para a censura, para a investigação e para a correção da subversão moral. Objetiva-se investigar como a atuação dos órgãos da Ditadura Civil-Militar articularam noções de masculinidades à uma subversão, ao mesmo tempo em que a cultura de massa disseminou uma maior produção contracultural atravessada por códigos disruptivos da categoria sexo-gênero-desejo, compartilhando uma efervescência marcada pela erosão do pudor. O argumento é que o período autoritário atravessou o Estado Ditatorial e favoreceu condições para o exercício de um contra-poder equivalente a onda de seu próprio autoritarismo, algo que não se extingue com a transição para o período democrático. Portanto, os homens que participaram da repressão, da censura e da tortura sexual, operaram com práticas sádicas de poder contra a Revolução Sexual, ao mesmo tempo que atuaram como exercício catalizador de práticas semelhantes às práticas da subcultura homoerótica fetichistas e sadomasoquista no mercado sexual. Nesse ponto, o fim do Estado Ditatorial compreende também pensar a Democracia como um regime de governo participativo e inclusivo, tributário da reconfiguração de pactos contrassexuais, na medida em que se propõe a formar um sistema contra o espelho narcísico das masculinidades viris, compreendendo as fissuras desses padrões como um convite a pensar a pluralidades das relações em um sistema aberto à diferenças formas de ser-estar-sentir no mundo.",
+    link_de_acesso: "Sem Link",
+  },
+  {
+    id: 314,
+    autoria: "MORAES, Marlison Souza",
+    titulo_trabalho:
+      "“Ser gay não é fácil, ser umbandista é mega e os dois juntos é bem díficil”: Afrorreligiosidade e Homoafetividade nos Terreiros de Umbanda em Igarapé-Açu/PA",
+    grau_academico: "Mestrado",
+    universidade_sigla: "UFPA",
+    universidade_nome: "Universidade Federal do Pará",
+    estado: "PA",
+    data_defesa: "2024-08-08",
+    cidade: "Belém",
+    regiao: "NORTE",
+    orientacao: "Agenor Sarraf Pacheco",
+    palavras_chaves:
+      "Afrorreligiosidade. Experiência. Homoafetividade. Identidade. Umbanda.",
+    resumo:
+      "Os terreiros afro-brasileiros, segundo a bibliografia especializada sobre o assunto, constituemse enquanto lugares mais abertos e receptivos as homossexualidades e demais orientações sexuais e identidades de gênero que fogem à heterenormatividade compulsória da sociedade. Isso porque diferente das outras religiões, a exemplo do catolicismo e do protestantismo, as manifestações afrorreligiosas não condenam abertamente a homossexualidade, possuindo, dessa forma, em suas comunidades, uma ausência da noção de pecado, constantemente atrelada a esses grupos mediante o cristianismo. Nesse sentido, esta pesquisa tem como objetivo analisar o lugar e os sentidos que as homoafetividades e identidades de gênero ocupam nas casas afrorreligiosas de Umbanda da cidade interiorana de Igarapé-Açu, município localizado no Nordeste paraense. Para isso, como recurso metodológico para o trato das fontes, foram realizadas entrevistas tanto com os chefes afrorreligiosos dos terreiros visitados mediante a utilização da história oral no tempo presente, assim como com as entidades dos templos religiosos arriadas em seus corpos justamente para entender a relação que a comunidade de terreiro estabelece com os sujeitos homossexuais participantes do sagrado da religião. Busquei ao longo do período de duração das investigações responder de que modo às experiências afrorreligiosas e homoafetivas empreendidas por esses indivíduos, no dia a dia e no convívio com o santo, auxiliavam na construção de suas identidades de gênero ligadas diretamente à r(existência) do corpo homossexual em contato com a religião afro-brasileira. Dessa forma, os resultados da pesquisa possibilitaram o entendimento de que esses corpos homoafetivos carregados com as suas sexualidades, subjetividades e histórias, potencializam os terreiros como territórios de liberdade, do encontro de diversas identidades e de resistência frente aos preconceitos historicamente destinados a essas populações.",
+    link_de_acesso: "Sem Link",
+  },
+  {
+    id: 315,
+    autoria: "MOREIRA, Lucas de Sousa",
+    titulo_trabalho:
+      "Em tempos de AIDS no Brasil: veja, sexualidade e um nó nos costumes (1981 – 1992)",
+    grau_academico: "Mestrado",
+    universidade_sigla: "UFC",
+    universidade_nome: "Universidade Federal do Ceará",
+    estado: "CE",
+    data_defesa: "2024-08-27",
+    cidade: "Fortaleza",
+    regiao: "NORDESTE",
+    orientacao: "Meize Regina de Lucena Luca",
+    palavras_chaves: "AIDS, Revista Veja, Sexualidade, Discurso",
+    resumo:
+      "Em 1981 os primeiros indícios da emergência de uma nova doença a nível internacional chegavam ao Brasil. Essa enfermidade que durante seus primeiros anos foi atravessada por diversas representações simbólicas, transformou-se em um dos maiores desafios da ciência que durante a segunda metade do século XX, demonstrou-se imbatível no combate de doenças, a exemplo da sífilis e da hanseníase. A AIDS, Síndrome da Imunodeficiência Adquirida, como será chamada a partir de 1983, mobilizou diversos setores da sociedade internacional, assim como, possibilitou a reflexão de diversos aspectos culturais na sociedade. Esta dissertação busca problematizar as formas pelas quais os discursos sobre a sexualidade são mobilizados pelas narrativas da doença expostas nas edições da revista Veja, entre os anos de 1981 à 1998. Por ser uma revista de circulação nacional, o semanário nos possibilita pensar historicamente sobre os modos pelos quais as narrativas sobre a AIDS transformaram-se em uma proliferação discursiva sobre a sexualidade no Brasil. Sob a ótica das relações de poder implícitas e explicitas nos discursos, iremos trabalhar com as dimensões teóricas que provém dos aportes da Histórica Cultural, nos baseando nas compressões de Roger Chartier sobre as representações, bem como, nas produções de poder e saber a partir do entendimento de Michel Foucault. Pretendemos, perceber como os discursos sobre a doença forjaram um saber que almejava um controle não somente sobre os corpos, mas também sobre a cultura sexual. Temos em mente que o processo de escrita da história leva em consideração procedimentos específicos. Assim, ao contextualizarmos esta pesquisa, temos em mente que uma das preocupações da História Social se relaciona na percepção das mudanças, das oscilações e da coesão entre os mecanismos sociais.",
+    link_de_acesso: "Sem Link",
+  },
+  {
+    id: 316,
+    autoria: "NAPOLI, Pablo Vinícius",
+    titulo_trabalho:
+      "\"O Senhor é meu Pastor e ele sabe que eu sou gay\" : dinâmicas sociais e religiosas na formação de uma igreja que concilia homossexualidade e cristianismo (EUA - 1960/1970)",
+    grau_academico: "Mestrado",
+    universidade_sigla: "UEM",
+    universidade_nome: "Universidade Estadual de Maringá",
+    estado: "PR",
+    data_defesa: "2025-01-01",
+    cidade: "Maringá",
+    regiao: "SUL",
+    orientacao: "Vanda Fortuna Serafim",
+    palavras_chaves:
+      "Troy Perry; Igreja da Comunidade Metropolitana; Igrejas inclusivas.",
+    resumo:
+      "Esta dissertação teve como principal objetivo analisar a fundação e crescimento inicial da Metropolitan Community Church, assim como o papel de seu líder e fundador nesse mesmo período. A principal fonte histórica utilizada foi a autobiografia do reverendo Troy Perry, fundador da Metropolitan Community Church, intitulada The Lord Is My Shepherd and He Knows I'm Gay, publicada em 1972. A Metropolitan Community Church é mundialmente conhecida como a igreja que com mais sucesso propôs a ideia da conciliação entre cristianismo e homossexualidade, tendo sido fundada em 1968 em Los Angeles. O trabalho é construído em torno de duas questões. Primeiro, tendo em vista o contexto religioso e social hostil, pergunta-se quais fatores levaram à ideia e à existência de instituições religiosas que tinham como foco central propor uma conciliação entre homossexualidade e cristianismo, como é o caso da igreja fundada por Perry. Segundo, dada a dificuldade de manter a coesão de um grupo novo construído em volta de uma ideia inédita, o que se comprova pela existência efemera de inúmeras outras instituições, questiona-se qual é a dinâmica religiosa e social presente na Metropolitan Community Church na sua fundação e expansão inicial que permitiu sua continuidade e sucesso como instituição religiosa. Para responder a essas questões, realizamos uma minuciosa revisão bibliográfica, em que concluímos a favor da necessidade de uma revisão das premissas que, majoritariamente, guiaram o campo de estudo. Argumentamos que dois pontos são essenciais e não discutidos, pelo menos de forma extensa, pela bibiliografia. Primeiro, a homossexualidade é tratada nos trabalhos como desvio, e não como diferença. Mesmo os autores que trabalham a ideia da homossexualidade como identidade não discutem a construção e historicidade dessa identidade. De acordo com nossa pesquisa, discutir a identidade homossexual, que na década de 1970 era formada em volta de comunidades homossexuais urbanas espalhadas pelo país, é um passo essencial para entender as igrejas que propunham a ideia da conciliação entre homossexualidade e religião, já que essas instituições religiosas nascem a partir dessas comunidades e dialogam com seus dilemas e soluções. Segundo, homossexualidade e religião são vistos como ideias antagônicas, o que em nossa visão ignora uma série de negociações e aproximações demonstradas nas fontes e contribui para uma visão dicotômica e não dinâmica das relações socias. Tendo construído esses dois pontos como bases para a análise da igreja e suportes para desenvolver os questionamentos centrais do trabalho, discutimos o papel que Perry ocupa como líder religioso, argumentando que a manutenção da dinâmica religiosa da igreja se dá em volta de um processo acelerado de institucionalização, mas também pela construção de Perry como um líder carismático. Essa premissa se comprova pela análise da autobiografia, em conjunto a uma série de outros documentos denominacionais, que é entendida aqui como um mito revelacionista cristão que coloca Perry como o profeta escolhido por deus para trazer a boa nova da conciliação entre homossexualidade e cristianismo.",
+    link_de_acesso: "Sem Link",
+  },
+  {
+    id: 317,
+    autoria: "OLIVEIRA, Fabrício Ferreira Santos de",
+    titulo_trabalho:
+      "A Praça da (Nova) República: Travestis, homossexuais e o \"povo paraense\" no Diário do Pará (1982-1989)",
+    grau_academico: "Mestrado",
+    universidade_sigla: "UFBA",
+    universidade_nome: "Universidade Federal da Bahia",
+    estado: "BA",
+    data_defesa: "2025-08-25",
+    cidade: "Salvador",
+    regiao: "NORDESTE",
+    orientacao: "Ana Carolina Barbosa Pereira",
+    palavras_chaves:
+      "Travestis; Homossexuais; Representações; Povo; Imprensa; Abjeção",
+    resumo:
+      "Esta dissertação analisa as representações de travestis e homossexuais que frequentavam a Praça da República em Belém do Pará entre 1982 e 1989, tomando como fonte principal o jornal Diário do Pará. O estudo investiga como esses grupos foram retratados como uma \"ameaça\" a ser combatida por meio de operações policiais como o \"Expurgo dos Viciados\", também batizada de \"Operação de repressão ao Gay Power\", articuladas entre o Estado e a imprensa. Examinamos as construções narrativas dessas notícias pelo uso estratégico da categoria \"povo\" para justificar medidas higienistas, em que raça, classe, gênero, profissão e sexualidade se cruzavam para operacionalizar tais políticas de abjeção. A “Nova República” em questão é, ao mesmo tempo, o Estado Democrático de Direito em ascensão no Brasil e sua relação com homossexuais e travestis, quanto o ponto turístico belenense frequentado por todos os estratos da sociedade paraense e seus turistas. Dessa forma, nossa investigação se ancora na História da Imprensa, mas também dialoga com a História Cultural do Social e os Estudos de Gênero e Sexualidade para compreender esta problemática.",
+    link_de_acesso: "Sem Link",
+  },
+  {
+    id: 318,
+    autoria: "OLIVEIRA, Maria Eduarda Santos de",
+    titulo_trabalho:
+      "Purpurinas e cassetetes: Teatro Vivencial e resistência cultural das homossexualidades à ditadura militar brasileira (anos 1970 a 1980)",
+    grau_academico: "Mestrado",
+    universidade_sigla: "UERJ",
+    universidade_nome: "Universidade do Estado do Rio de Janeiro",
+    estado: "RJ",
+    data_defesa: "2024-05-28",
+    cidade: "São Gonçalo",
+    regiao: "SUDESTE",
+    orientacao: "Izabel Priscila Pimentel da Silva",
+    palavras_chaves: "teatro; resistência; ditadura; Vivencial.",
+    resumo:
+      "A presente dissertação tem por objetivo analisar a resistência das homossexualidades no teatro brasileiro por meio da trajetória do grupo de teatro Vivencial nas décadas de 1970 e 1980 em Olinda / Recife. Através da Nova Historia cultural e da História Oral, buscamos analisar a trajetória do grupo de teatro Vivencial na construção do seu território de resistência frente à repressão exercida pelo estado autoritário brasileiro que se instalou após o golpe civil–militar de 1964 e por opressões exercidas por parte da sociedade em geral, dos grupos do campo teatral e dos grupos da esquerda brasileira.",
+    link_de_acesso: "Sem Link",
+  },
+  {
+    id: 319,
+    autoria: "PEREIRA, Francisco Éverton",
+    titulo_trabalho:
+      "A gente só quer estudar: o ensino de história, os direitos humanos e a população LGBTQIAPN+",
+    grau_academico: "Mestrado",
+    universidade_sigla: "UNIFESSPA",
+    universidade_nome: "Universidade Federal do Sul e Sudeste do Pará",
+    estado: "PA",
+    data_defesa: "2024-07-04",
+    cidade: "Xinguara",
+    regiao: "NORTE",
+    orientacao: "Bruno Silva",
+    palavras_chaves:
+      "Ensino de História; Educação; Direitos Humanos; Relações de Gênero; LGBTQIAPN+",
+    resumo:
+      "O presente texto é uma reflexão sobre a importância de abordagens escolares que relacionem o ensino de História através de discussões sobre as leis de Direitos Humanos, elaborada pela Organização das Nações Unidas (ONU) no ano de 1948. Nesse sentido, propõe-se uma reflexão sobre como o Ensino de História pode ser um espaço que propõe soluções para que as pessoas Lésbicas, Gays, Bissexuais, Transexuais, Queers, Intersexuais, Assexuais, Pansexuais, Não-binários e ademais orientações sexuais, ocupem seus espaços sociais, pautados nos direitos humanos que estão inseridos na constituição e nas leis de educação brasileiras. Optou-se também pelo uso das fontes orais como forma de analisar as rupturas e as permanências da LGBTfobia no espaço escolar e como o Ensino de História pode ser um caminho para inclusão destes estudantes no espaço escolar. Como produto, foi produzido o podcast “Bora Planejar?”, que de forma leve e dinâmica buscou demonstrar a partir dos relatos orais, como os professores de História podem traçar metodologias de Ensino ativas, para a promoção de aulas inclusivas.",
+    link_de_acesso: "Sem Link",
+  },
+  {
+    id: 320,
+    autoria: "PINTO, Rhanielly Pereira do Nascimento",
+    titulo_trabalho:
+      "Ativismos ao sul: entrelaçando movimentos homossexuais na Argentina (1967-1976), Brasil (1978-1982) e Colômbia (1978-1982).",
+    grau_academico: "Doutorado",
+    universidade_sigla: "UFSC",
+    universidade_nome: "Universidade Federal de Santa Catarina",
+    estado: "SC",
+    data_defesa: "2025-04-29",
+    cidade: "Florianópolis",
+    regiao: "SUL",
+    orientacao: "Não disponível",
+    palavras_chaves:
+      "Movimentos Homossexuais; Guerra Fria; América Latina; História Global.",
+    resumo:
+      "Esta tese investiga a formação de um contradiscurso global sobre a sexualidade caracterizado pela emergência de movimentos homossexuais na Argentina, Brasil e Colômbia entre 1967 e 1983. Ao longo da segunda metade do século XX a América Latina experimentou efeitos específicos da Guerra Fria. Assim como outros elementos da vida social humana a sexualidade tornou-se instrumento político de regulação. Partindo da abordagem da História Global, esta tese analisa os documentos internos, boletins e outros periódicos da Frente de Liberação Homossexual Argentina, do Movimento Homossexual Brasileiro e do Movimento Homossexual Colombiano. A partir desta análise foi possível compreender as formas de articulação política destes movimentos, as suas propostas de liberação homossexual e sua relação política com outras organizações sociais do período, tais como os feminismos e as esquerdas nacionais. Discutiu-se ainda a formação de um movimento transnacional tensionando as redes de solidariedade e as denúncias de violências sofridas por homossexuais, lésbicas e travestis a partir do corpus documental analisado. Ao realizar tal análise, esta tese confirma as relações transnacionais e suas mudanças integradas destacando os regimes de visibilidade e repressão política, assim como as influências e redes estabelecidas com outros movimentos pelo globo.",
+    link_de_acesso: "Sem Link",
+  },
+  {
+    id: 321,
+    autoria: "REIS, Alexandre Henrique de Carvalho",
+    titulo_trabalho:
+      "Entre o corpo e a identidade: saberes e práticas médicas no contexto da primeira cirurgia de transgenitalização do Brasil",
+    grau_academico: "Mestrado",
+    universidade_sigla: "UnB",
+    universidade_nome: "Universidade de Brasília",
+    estado: "DF",
+    data_defesa: "2024-08-27",
+    cidade: "Brasília",
+    regiao: "CENTRO-OESTE",
+    orientacao: "André Cabral Honor",
+    palavras_chaves:
+      "Roberto Farina; Waldirene Nogueira; transexualidade; transgenitalização; ciências da sexualidade; patologização da transexualidade; direitos transexuais.",
+    resumo:
+      "Esta dissertação tem como objetivo analisar as condições epistemológicas e históricas que possibilitaram o desenvolvimento da ideia de transexualidade no pensamento médico brasileiro. Para isso, foi estudado o processo judicial número 799, de 1976, movido pelo Ministério Público de São Paulo contra o cirurgião Roberto Farina, responsável pela primeira cirurgia de redesignação de sexo realizada no Brasil. A operação, realizada em Waldirene Nogueira em 1971, foi denunciada por Luiz de Mello Kujawski, Procurador de Justiça de São Paulo, como lesão corporal, sob o argumento de que teria resultado na mutilação genital da paciente. A partir da análise do vocabulário médico utilizado por Farina em sua defesa, bem como de seus livros e da literatura sobre ciências da sexualidade, mapeei os caminhos percorridos pelo pensamento médico brasileiro na tentativa de conceber e normalizar corpos considerados sexualmente ambíguos. Concluí que três fatores foram determinantes para o surgimento da ideia de transexualidade no Brasil: a disseminação de uma literatura médico-científica internacional, sua apropriação por médicos em hospitais universitários de São Paulo e Rio de Janeiro, e o avanço das tecnologias cirúrgicas que possibilitaram os primeiros processos de transição de gênero.",
+    link_de_acesso: "Sem Link",
+  },
+  {
+    id: 322,
+    autoria: "REIS, Wagner Roberto Locks",
+    titulo_trabalho:
+      "\"ChanacomChana também é bacana\": lésbicas e comunicação militante na abertura política brasileira (1981-1987).",
+    grau_academico: "Mestrado",
+    universidade_sigla: "UFSC",
+    universidade_nome: "Universidade Federal de Santa Catarina",
+    estado: "SC",
+    data_defesa: "2024-03-26",
+    cidade: "Florianópolis",
+    regiao: "SUL",
+    orientacao: "Janine Gomes da Silva",
+    palavras_chaves:
+      "Boletim ChanacomChana; Imprensa Alternativa; Imprensa Lésbica; Movimento Homossexual; Ditadura Militar.",
+    resumo:
+      "Esta dissertação tem como objetivo analisar as práticas de comunicação militante adotadas pelo periódico ChanacomChana e suas produtoras durante seu período de circulação (1981-1987). Considerado um marco da primeira onda da imprensa lésbica brasileira, o ChanacomChana foi um veículo de informação e sociabilidade editado por militantes do Grupo de Ação Lésbica-Feminista (GALF) no Estado de São Paulo, onde atuavam. Suas 13 edições, publicadas sem periodicidade fixa, contam com editorias voltadas ao entretenimento, arte, informes, trocas de contatos, articulação e debates políticos entre mulheres lésbicas. A pesquisa é baseada na análise de características técnicas e editoriais do periódico, na catalogação de seus conteúdos e na articulação de referencial teórico a respeito da história do boletim e sua relação com o contexto ideológico de instauração da ditadura brasileira. Busca-se, assim, contribuir para a expansão e aprofundamento das concepções de resistência às violências políticas perpetradas pelo regime militar.",
+    link_de_acesso: "Sem Link",
+  },
+  {
+    id: 323,
+    autoria: "RODRIGUES, Amanda Shelle Paula",
+    titulo_trabalho:
+      "Eu sou a minha arte: representação social lésbica em Cassandra Rios (1979-1983)",
+    grau_academico: "Mestrado",
+    universidade_sigla: "UFC",
+    universidade_nome: "Universidade Federal do Ceará",
+    estado: "CE",
+    data_defesa: "2024-08-29",
+    cidade: "Fortaleza",
+    regiao: "NORDESTE",
+    orientacao: "Cláudia Freitas de Oliveira",
+    palavras_chaves: "Cassandra Rios, Autoria, Lesbianidades",
+    resumo:
+      "Esta dissertação, intitulada \"Eu sou a minha arte: A representação social lésbica em Cassandra Rios (1979-1983)\", busca compreender a transformação na representação da lesbianidade na obra \"Eu sou uma lésbica\" (1981), de Cassandra Rios. O foco do estudo está em identificar e analisar os fatores sociais, culturais e políticos que influenciaram essa mudança na abordagem da autora sobre o tema. Para isso, utilizo como base teórica os trabalhos de Roger Chartier, Sandra Reimão, Marcelino, Antônio Candido, Marco Napolitano e Renan Quinalha, que oferecem subsídios para entender as relações entre literatura, censura e a construção social da identidade lésbica na obra de Rios.",
+    link_de_acesso: "Sem Link",
+  },
+  {
+    id: 324,
+    autoria: "RUBBI, Gustavo de Souza",
+    titulo_trabalho:
+      "Perdidas na esquina: lutas de representações e composições visuais das travestis no jornal Lampião da Esquina - RJ (1978-1981)",
+    grau_academico: "Mestrado",
+    universidade_sigla: "UFU",
+    universidade_nome: "Universidade Federal de Uberlândia",
+    estado: "MG",
+    data_defesa: "2024-02-23",
+    cidade: "Uberlândia",
+    regiao: "SUDESTE",
+    orientacao: "Carla Miucci Ferraresi de Barros",
+    palavras_chaves: "Travesti, Lampião de Esquina, Representação, Visualidade",
+    resumo:
+      "Em 1978, a imprensa brasileira noticiou que os horizontes de expectativas se abriam para uma liberalização do contexto político nacional. Com os vislumbres de ventos favoráveis para uma certa abertura democrática, surgiu nessa conjuntura, o jornal Lampião da Esquina. Produzido e editado por homossexuais, o periódico circulou entre abril de 1978 e julho de 1981 e publicou trinta e oito edições regulares e três edições extras, das quais cerca de vinte e oito edições destacaram através de reportagens, artigos de opinião, entrevistas e cartas a temática de gênero e corpo das travestilidades. Nesse sentido, a fim de compreender os matizes que caracterizaram os processos de construção identitária das travestis o presente trabalho tem como objetivo investigar as trajetórias representacionais e as composições visuais referente a essas identidades veiculadas pelo jornal Lampião da Esquina, analisando de que forma o projeto político e o projeto gráfico produzidos pelos editores e colaboradores influenciaram nas narrativas acerca das travestilidades. Para alcançar o objetivo proposto, foi analisado a disseminação, às disputas e os tensionamentos acerca das composições travestis, buscando evidenciar as tensões presentes nas diferentes formas de representar essas identidades e a maneira pela qual o jornal contribuiu para a reafirmação de antigos estereótipos e para a construção de novos, acerca das travestilidades. Utilizou-se, principalmente, as perspectivas de gênero de Dona Haraway, o conceito de representações de Chartier, bem como o conceito de visualidade de Nicholas Mirzoeff. O estudo das representações e visualidades elaboradas pelos editores acerca das travestilidades possibilitou revelar que ao decorrer das publicações os editores agruparam as múltiplas identidades que se mesclavam em torno da concepção de homossexuais. Este trabalho revelou, também, que o periódico atuou produzindo uma determinada prática imaginaria das travestis, atribuindo certos comportamentos e características a essas identidades. Ademais, o estudo do projeto político e gráfico da fonte, favoreceu a composição de um quadro imagético/representacional das travestis durante os anos 1970 e 1980.",
+    link_de_acesso: "Sem Link",
+  },
+  {
+    id: 325,
+    autoria: "SAMPAIO, Matheus Augusto de Almeida",
+    titulo_trabalho:
+      "Temas e taras do cinema nacional : a sexualidade na sétima arte brasileira entre 1980-1987.",
+    grau_academico: "Mestrado",
+    universidade_sigla: "UFOP",
+    universidade_nome: "Universidade Federal de Ouro Preto",
+    estado: "MG",
+    data_defesa: "2025-11-14",
+    cidade: "Mariana",
+    regiao: "SUDESTE",
+    orientacao: "Mateus Henrique de Faria Pereira",
+    palavras_chaves:
+      "Sexo na cultura popular, Cinema, Censura, Pornografia na cultura popular, Internet",
+    resumo:
+      "O presente trabalho analisa a trajetória dos primeiros filmes pornográficos produzidos no Brasil, observando como suas formas de representação dialogam com as transformações sociais, culturais e econômicas do país. Inicialmente, apresenta a consolidação da mídia pornográfica no cenário internacional e, em seguida, examina a inserção do Brasil nesse mercado, ressaltando suas especificidades históricas e simbólicas. Em termos metodológicos, o estudo descreve a transição entre as produções pioneiras que abordaram o sexo de maneira mais explícita e a recepção dessas obras no campo social e jurídico. Por meio da análise fílmica, propõe-se um retrato da sociedade brasileira e dos temas que ela escolheu representar e consumir nas telas até 1987. Por fim, discute-se o declínio desse segmento cinematográfico em um contexto de crise econômica e cultural, que levou à separação definitiva entre cinema e pornografia e ao surgimento de um mercado adulto independente, no qual o Brasil se tornaria referência nos anos seguintes.",
+    link_de_acesso: "Sem Link",
+  },
+  {
+    id: 326,
+    autoria: "SANTOS, Henrique Cintra",
+    titulo_trabalho:
+      "Conexões e resistências globais queer durante a Guerra Fria: movimentos LGBTQIA+ na ditadura militar brasileira e na Alemanha Oriental.",
+    grau_academico: "Doutorado",
+    universidade_sigla: "UFSC",
+    universidade_nome: "Universidade Federal de Santa Catarina",
+    estado: "SC",
+    data_defesa: "2024-02-22",
+    cidade: "Florianópolis",
+    regiao: "SUL",
+    orientacao: "Janine Gomes da Silva",
+    palavras_chaves:
+      "História Global; História LGBTQIA+; Ditadura Militar; Alemanha Oriental",
+    resumo:
+      "Essa tese pretende aproximar os campos da História Global e o dos Estudos de Gênero e Sexualidade, visto que, até então, ambos têm se interseccionado de forma bastante limitada. A partir do enfoque em dois contextos na Guerra Fria, a ditatura militar no Brasil e o regime ditatorial na Alemanha Oriental, é analisado de que forma ambos os lados da disputa ideológica encontraram na repressão às sexualidades dissidentes um instrumento político e discursivo. Além disso, é almejado também observar como tais sujeitos resistiram a estes regimes e construíram movimentos políticos em seus países. Utilizando documentos do movimento LGBTQIA+ brasileiro, parte do Arquivo Edgard Leuenroth em Campinas, e do movimento homossexual alemão oriental, disponível no Schwules Museum em Berlim, o trabalho dá especial destaque às conexões globais mantidas por estes grupos. Ao realizar tal análise, descontrói-se uma narrativa típica da Guerra Fria que desconsidera as diferentes iniciativas e os protagonismos transnacionais mantidos pelos dissidentes da cisheteronormatividade na Europa Central e do Leste e no Sul Global. Essa compreensão mais complexa e atenta às nuances e conexões globais atesta a proficuidade de um olhar global para a historiografia queer. Ao mesmo tempo, comprova a necessidade da História Global considerar a diversidade de gênero e sexualidade em seus empreendimentos.",
+    link_de_acesso: "Sem Link",
+  },
+  {
+    id: 327,
+    autoria: "SANTOS, Hévila Maria Sousa",
+    titulo_trabalho:
+      "Censura e marginalidade em Cassandra Rios: o esquecimento como política",
+    grau_academico: "Mestrado",
+    universidade_sigla: "UFMA",
+    universidade_nome: "Universidade Federal do Maranhão",
+    estado: "MA",
+    data_defesa: "2024-03-08",
+    cidade: "São Luís",
+    regiao: "NORDESTE",
+    orientacao: "Vítor de Oliveira Pinto Coelho",
+    palavras_chaves:
+      "Cassandra Rios; Censura; Ditadura; Homossexualidade; Lesbianismo.",
+    resumo:
+      "Cassandra Rios (1932-2002), escritora paulista conhecida por escrever romances lésbicos e eróticos, foi censurada durante todo o regime civil-militar que esteve em vigência no Brasil entre os anos 1964 e 1985. De acordo com o regime, suas obras eram inadequadas para a população brasileira, pois ofendia os valores morais e os bons costumes que se buscava preservar ao povo brasileiro. Esse discurso não foi criado pelos militares no poder, tampouco se restringiu à realidade brasileira reservada a esse período. O viés teórico escolhido trata, portanto, da História do Tempo Presente, ditadura civil-militar no Brasil, gênero e esquecimento, visto que Rios é esquecida como artista mais censurada durante a ditadura no Brasil. Com as contribuições de Dosse (2012), Fico (2002, 2012), Reimão (2011, 2014), Foucault (1988; 1996), Trevisan (2018), Scott (1995), Witting (2022), Green e Quinalha (2021) e Pollak (1989), tendo como fontes cartas escritas ao Ministro da Justiça, notícias de jornais sobre Cassandra Rios e romances da autora, esta dissertação discorre entre a História, a homossexualidade, a política e a censura.",
+    link_de_acesso: "Sem Link",
+  },
+  {
+    id: 328,
+    autoria: "SANTOS, José Edson Amorim dos",
+    titulo_trabalho:
+      "Reflexões sobre o debate de gênero e sexualidade no ensino de História: da BNCC ao novo ensino médio na cidade de Cubati/PB (2022-2024).",
+    grau_academico: "Mestrado",
+    universidade_sigla: "UFCG",
+    universidade_nome: "Universidade Federal de Campina Grande",
+    estado: "PB",
+    data_defesa: "2025-09-30",
+    cidade: "Campina Grande",
+    regiao: "NORDESTE",
+    orientacao: "Joedna Reis de Meneses",
+    palavras_chaves:
+      "Ensino de História; Gênero e Sexualidade; BNCC; Novo Ensino Médio; Cubati/PB.",
+    resumo:
+      "Esta dissertação aborda as temáticas de gênero, sexualidade e diversidade no ensino. Esta dissertação aborda as temáticas de gênero, sexualidade e diversidade no ensino de História, com foco no recorte temporal de 2022 a 2024. O objetivo central da pesquisa é analisar historicamente como essas discussões são incorporadas, ou silenciadas, no Projeto Político-Pedagógico (PPP 2022) e nas práticas de ensino da Escola Cidadã Integral Técnica (ECIT) Iolanda Tereza Chaves de Lima, situada na cidade de Cubati/PB. A problematização central busca compreender de que maneira as sensibilidades e representações da cultura escolar local influenciam o tratamento desses temas em meio ao avanço de discursos conservadores e reformas educacionais recentes.A fundamentação teórica ancora-se na História Cultural e na História da Educação, dialogando com autores como Michel Foucault, Judith Butler, Guacira Lopes Louro, Sandra Pesavento e Fernando Seffner. Metodologicamente, o estudo caracteriza-se como uma pesquisa qualitativa baseada na análise documental, abrangendo os Parâmetros Curriculares Nacionais (PCN), a Base Nacional Comum Curricular (BNCC), a Reforma do Ensino Médio (NEM) e o próprio PPP da instituição pesquisada. Busca-se demonstrar que o cenário educacional contemporâneo é marcado por uma lógica neotecnicista e neoliberal, que promove a fragmentação curricular e o esvaziamento do pensamento crítico nas humanidades. No contexto local de Cubati, identificou-se que a cultura escolar, atravessada por heranças do patriarcalismo e do conservadorismo religioso, impõe resistências e silenciamentos que dificultam a inclusão efetiva das pautas de gênero e sexualidade no cotidiano pedagógico. Destaca-se que embora o PPP da escola apresente um discurso alinhado aos princípios democráticos e à formação cidadã, existe uma omissão normativa e uma desarticulação entre o prescrito e o vivido. O silenciamento desses temas funciona como um dispositivo de normatização que perpetua desigualdades e invisibiliza a população LGBTQIAPN+. Por fim, a dissertação reafirma o papel do ensino de História como prática mediadora antipreconceito, essencial para a ativação da consciência histórica e para a promoção de uma educação plural, inclusiva e respeitosa à dignidade humana.",
+    link_de_acesso: "Sem Link",
+  },
+  {
+    id: 329,
+    autoria: "SILVA, Andrey Tironi da",
+    titulo_trabalho:
+      "A escrita trans como potência: subjetividades e epistemologias no livro “Eu Travesti” de Luísa Marilac (2019)",
+    grau_academico: "Mestrado",
+    universidade_sigla: "UNIOESTE",
+    universidade_nome: "Universidade Estadual do Oeste do Paraná",
+    estado: "PR",
+    data_defesa: "2024-09-30",
+    cidade: "Marechal Cândido Rondon",
+    regiao: "SUL",
+    orientacao: "Carla Cristina Nacke Conradi",
+    palavras_chaves:
+      "Epistemologias Trans Escrevivência Trans Subjetividade Transfeminismo Luísa Marilac",
+    resumo:
+      "O presente trabalho aborda o estudo de autobiografias travestis, em específico o livro “Eu Travesti” – Memórias de Luísa Marilac (2021) escrito por Luísa Marilac em parceria com a jornalista Nana Queiroz. O livro foi escolhido partindo da intenção e possibilidades de analisar como o recurso autobiográfico escrito por mulheres trans e travestis se constituem como formas de elaboração de epistemologias no campo do gênero. Além disso, o tema autobiografia trans nos permite trabalhar com outros conceitos mais abrangentes dentro do que é habitualmente proposto para este tipo de fontes, como por exemplo, o conceito de escrevivência trans e o de transfeminismo. A pesquisa procura desse modo, perceber e analisar de que forma as vidas de pessoas transexuais e travestis podem ser vistas e compreendidas como produtoras de conhecimentos dentro da nossa sociedade cisgênera, levando em consideração que a escrita é um modo de subjetivação de todas as pessoas.",
+    link_de_acesso: "Sem Link",
+  },
+  {
+    id: 330,
+    autoria: "SOARES, Anderson da Silva",
+    titulo_trabalho:
+      "Discursos e representacoes dos corpos durante a ditadura militar no Brasil (1968-1979)",
+    grau_academico: "Doutorado",
+    universidade_sigla: "UFRN",
+    universidade_nome: "Universidade Federal do Rio Grande do Norte",
+    estado: "RN",
+    data_defesa: "2025-09-15",
+    cidade: "Natal",
+    regiao: "NORDESTE",
+    orientacao: "Henrique Alonso de Albuquerque Rodrigues Pereira",
+    palavras_chaves:
+      "Corpo; Ditadura Militar Brasileira; Discurso; Representação; Tortura.",
+    resumo:
+      "O objeto de estudo desta tese são as representações e discursos sobre os corpos humanos produzidos nos anos de vigência do AI-5 durante a ditadura militar no Brasil. Para historicizá-los, analisamos documentos originários dos órgãos de censura e repressão (principalmente os da DCDP: Divisão de Censura de Diversões Públicas), cartas de cidadãos comuns endereçadas ao governo, registros de memórias, matérias de revistas e produção bibliográfica sobre o recorte temporal pesquisado. A partir da análise documental, sustentamos nosso questionamento sobre o contexto das enunciações e dos silenciamentos, que construíram estereótipos imagéticos-discursivos, verdades e naturalizações sobre os corpos daquele contexto. A problemática desta tese nos aponta a compreensão do corpo como um locus privilegiado para a historicização da produção de discursos e elementos simbólicos que sustentaram a relação entre as questões macrossociais e micropolíticas durante a ditadura militar no Brasil. Este processo de historicização do corpo possibilitou compreender as dinâmicas de poder e circulação de saberes que substanciavam os discursos e representações presentes nos pareceres dos órgãos de censura e repressão, os quais alegavam, com radicalidade, a “defesa da moral e dos bons costumes”. A criminalização e estigmatização de corpos considerados “indesejáveis”, “desviantes” e “imorais” nos pareceres revelaram a presença de uma pedagogia autoritária e saneadora. Assim, concluímos que o regime ditatorial não se sustentou ou se impôs apenas com base em aparatos bélicos e repressivos. Neste desafiante processo de historicização, está presente o reconhecimento da dimensão política e simbólica da utilização da tortura, apontando-a como deliberado desejo de ataque e correção aos corpos rebelados, bem como exaltação do poder punitivo extremado. Estão inclusos neste processo de historicização a relação da ‘moral revolucionária’ das esquerdas do período com os corpos e a resistência dos artistas diante do violento processo de vigilância, censura e repressão de suas produções durante a vigência do Ato Institucional nº 5.",
+    link_de_acesso: "Sem Link",
+  },
+  {
+    id: 331,
+    autoria: "SOUTO, Gabriel de Araujo",
+    titulo_trabalho:
+      "Trabalho precário e identidades LGBTQIAP+: Uma história social dos trabalhadores de Call Center em Campina Grande (2012 - 2024)",
+    grau_academico: "Mestrado",
+    universidade_sigla: "UFPB",
+    universidade_nome: "Universidade Federal da Paraíba",
+    estado: "PB",
+    data_defesa: "2024-08-26",
+    cidade: "João Pessoa",
+    regiao: "NORDESTE",
+    orientacao: "Ana Beatriz Ribeiro Barros Silva",
+    palavras_chaves:
+      "call center, LGBTQIAP+, teleatendentes - Paraíba, processo de trabalho - call center",
+    resumo:
+      "A pesquisa busca analisar o processo de trabalho, precarização e identidades LGBTQIAP+ no setor de Call Center em Campina Grande-PB. O presente estudo se utiliza da tradição do materialismo histórico, principalmente de Marx e Engels, e sua visão crítica a respeito da dinâmica exploratória e opressiva do capital sobre o trabalho. A pesquisa se vale ainda das contribuições de obras sobre as transformações do mundo do trabalho no Brasil de autores tais como Ruy Braga e Marcelo Badaró. O trabalho também recorre às discussões que vislumbram o contexto do aumento expressivo no número de teleatendentes no Brasil em virtude do avanço neoliberal na década de 1990, a exemplo de Ricardo Antunes. Entre os sujeitos explorados e oprimidos, destacam-se jovens universitários, mulheres, negros e LGBTQIAP+. Para essas e outras discussões, serão utilizados os aportes encontrados em dados coletados via Google Forms, Processos Judiciais Eletrônicos do Tribunal Regional do Trabalho da 13ª Região (PB) disponíveis para consulta no site do TRT e depoimentos orais. Nessa documentação arrolada, buscamos analisar casos específicos de precarização, trazendo discussões relacionadas a opressões de gênero, raça e orientação sexual no setor.",
+    link_de_acesso: "Sem Link",
+  },
+  {
+    id: 332,
+    autoria: "TEIXEIRA, Arthur Rocha Martins Rodrigues",
+    titulo_trabalho:
+      "Sexo, amor e amizade : homossexualidade no monasticismo medieval (1050-1157)",
+    grau_academico: "Mestrado",
+    universidade_sigla: "UNICAMP",
+    universidade_nome: "Universidade Estadual de Campinas",
+    estado: "SP",
+    data_defesa: "2024-02-28",
+    cidade: "Campinas",
+    regiao: "SUDESTE",
+    orientacao: "Neri de Barros Almeida",
+    palavras_chaves:
+      "homossexualidade, monasticismo, afetividade, teoria queer, Pedro Damiano, Anselmo da Cantuária, Elredo de Rievaulx.",
+    resumo:
+      "Este estudo contribui para a compreensão dos debates a respeito da homossexualidade na Idade Média, a partir de um conjunto de documentos monásticos, analisados à luz de concepções atuais que envolvem os saberes sobre sexo, sexualidade e afetividade. Contribuo para uma historiografia que, desde a década de 1990, tem dado grande importância para análise histórica da homossexualidade nos estudos queer, que, no entanto, enfatizou a dimensão sexual e ignorou, em grande parte, a afetividade. Durante a Idade Média, a sexualidade era vista principalmente de uma perspectiva de repressão e controle institucional cristão. Através da leitura dos escritos de Pedro Damiano, Anselmo da Cantuária e Elredo de Rievaulx, proponho um panorama das vivências sexuais na época, que variavam de maior a menor repressão. A análise abrange tanto o aspecto sexual quanto o afetivo das vivências e construções teológicas desses autores. Desde os anos 1990, a teoria queer propõe uma leitura da sexualidade que vá além da heterossexualidade, explorando outras formas de experiências sexuais, para romper com a normatividade imposta à Idade Média. No entanto, ao transformar a história da homossexualidade em uma história exclusivamente de sexo entre homens, essa teoria negligencia a dimensão afetiva da sexualidade. Assim, propomos uma análise que considere tanto a dimensão sexual quanto a afetiva, resultando em uma história da homossexualidade na Idade Média que abranja as formas de homossexualidade, tal como as compreendemos atualmente.",
+    link_de_acesso: "Sem Link",
   }
-  
+
 ];
 
 export default Teses;

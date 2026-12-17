@@ -44,7 +44,7 @@ export default function Dashboard(props) {
               fontSize: "16px",
             }}
           >
-            Explore pesquisas sobre dissidências sexuais e desobediências de gênero na pós-graduação em História no Brasil, entre 1994 e 2023. Navegue por dados interativos, descubra redes de saberes e analise os dados sobre as investigações que buscam romper silêncios e contar outras histórias
+            Explore pesquisas sobre dissidências sexuais e desobediências de gênero na pós-graduação em História no Brasil, entre 1994 e 2025. Navegue por dados interativos, descubra redes de saberes e analise os dados sobre as investigações que buscam romper silêncios e contar outras histórias
           </Typography>
 
           <Typography

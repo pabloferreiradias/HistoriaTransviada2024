@@ -1,13 +1,11 @@
 import * as React from "react";
 import Box from "@mui/material/Box";
+import ButtonBase from "@mui/material/ButtonBase";
 import Container from "@mui/material/Container";
 import Stack from "@mui/material/Stack";
 import Typography from "@mui/material/Typography";
-import { useTheme } from "@mui/material/styles";
 
 export default function Entrevistas(props) {
-  const theme = useTheme();
-
   const videoData = [
     {
       id: "8ouAnlVitio",
@@ -77,6 +75,18 @@ export default function Entrevistas(props) {
     },
   ];
 
+  const [selected, setSelected] = React.useState(videoData[0]);
+  // Só dá autoplay depois que o usuário escolhe um vídeo
+  const [autoplay, setAutoplay] = React.useState(false);
+  const playerRef = React.useRef(null);
+
+  const handleSelect = (video) => {
+    setSelected(video);
+    setAutoplay(true);
+    // No celular a lista fica abaixo do player, então volta até ele
+    playerRef.current?.scrollIntoView({ behavior: "smooth", block: "nearest" });
+  };
+
   return (
     <Box id="hero">
       <Container
@@ -110,40 +120,103 @@ export default function Entrevistas(props) {
           >
             Para a realização da pesquisa, conversei com dez pessoas pesquisadoras da área sobre as motivações, as dificuldades e outros detalhes sobre a feitura de suas teses e dissertações. Todas estão disponíveis aqui e no canal do Youtube.
           </Typography>
-          <div>
-            <ul
-              style={{
-                listStyle: "none",
-                padding: 0,
-                display: "flex",
-                flexWrap: "wrap",
-              }}
-            >
-              {videoData.map((video) => (
-                <li
-                  key={video.id}
-                  style={{
-                    margin: "10px",
-                    flex: "0 0 30%",
-                    minWidth: "200px",
-                  }}
-                >
-                  <a
-                    href={video.link}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    <img
-                      src={video.preview}
-                      alt={video.title}
-                      style={{ width: "80%", height: "auto" }}
-                    />
-                    <p>{video.title}</p>
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </div>
+          <Box
+            sx={{
+              display: "grid",
+              gridTemplateColumns: { xs: "minmax(0, 1fr)", md: "minmax(0, 2fr) minmax(0, 1fr)" },
+              gap: 3,
+              width: "100%",
+              pb: 6,
+            }}
+          >
+            {/* Player */}
+            <Box ref={playerRef} sx={{ scrollMarginTop: "100px", alignSelf: "start" }}>
+              <Box
+                // A key recria o iframe e evita sujar o histórico do navegador
+                key={selected.id}
+                component="iframe"
+                src={`https://www.youtube-nocookie.com/embed/${selected.id}?rel=0${
+                  autoplay ? "&autoplay=1" : ""
+                }`}
+                title={selected.title}
+                allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+                allowFullScreen
+                referrerPolicy="strict-origin-when-cross-origin"
+                sx={{
+                  display: "block",
+                  width: "100%",
+                  aspectRatio: "16 / 9",
+                  border: 0,
+                  borderRadius: 2,
+                  bgcolor: "black",
+                }}
+              />
+              <Typography variant="h5" component="h3" aria-live="polite" sx={{ mt: 2 }}>
+                {selected.title}
+              </Typography>
+            </Box>
+
+            {/* Lista de vídeos: rola ao lado do player em telas grandes */}
+            <Box sx={{ position: "relative" }}>
+              <Box
+                component="ul"
+                sx={{
+                  listStyle: "none",
+                  m: 0,
+                  p: 0,
+                  position: { md: "absolute" },
+                  inset: { md: 0 },
+                  overflowY: { md: "auto" },
+                }}
+              >
+                {videoData.map((video) => {
+                  const active = video.id === selected.id;
+                  return (
+                    <li key={video.id}>
+                      <ButtonBase
+                        onClick={() => handleSelect(video)}
+                        aria-current={active ? "true" : undefined}
+                        focusRipple
+                        sx={{
+                          width: "100%",
+                          justifyContent: "flex-start",
+                          gap: 1.5,
+                          p: 1,
+                          borderRadius: 2,
+                          textAlign: "left",
+                          bgcolor: active ? "action.selected" : "transparent",
+                          "&:hover": { bgcolor: active ? "action.selected" : "action.hover" },
+                          "&.Mui-focusVisible": {
+                            outline: "2px solid",
+                            outlineColor: "primary.main",
+                            outlineOffset: "-2px",
+                          },
+                        }}
+                      >
+                        <Box
+                          component="img"
+                          // mqdefault existe para todo vídeo e é leve
+                          src={`https://img.youtube.com/vi/${video.id}/mqdefault.jpg`}
+                          alt=""
+                          loading="lazy"
+                          sx={{
+                            width: 128,
+                            flexShrink: 0,
+                            aspectRatio: "16 / 9",
+                            objectFit: "cover",
+                            borderRadius: 1,
+                          }}
+                        />
+                        <Typography variant="body2" sx={{ fontWeight: active ? 700 : 400 }}>
+                          {video.title}
+                        </Typography>
+                      </ButtonBase>
+                    </li>
+                  );
+                })}
+              </Box>
+            </Box>
+          </Box>
         </Stack>
       </Container>
     </Box>
